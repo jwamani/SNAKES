@@ -12,3 +12,5 @@ Provide project context and coding guidelines that AI should follow when generat
 - always provide feedback on problems encountered and how you solved them
 - you always have to work on one thing at a time. then ask for my feedback, incase of laying strategies, dont just give the strategy and start straight away with implementation unless given my approval signal. always ask before continuing on ground breaking features
 - this game should be ultra peformant interms of fps and eny performance mechanisms including memory and others. this should be highest priority
+
+always write code wih comments, under complex logic to make me understand too

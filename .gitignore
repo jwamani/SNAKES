@@ -1,7 +1,6 @@
 # Python bytecode files
 __pycache__/
-*.py[cod]
-*$py.class
+
 
 # Virtual environments
 venv/
@@ -18,11 +17,9 @@ snake_env/
 *.swp
 *.swo
 
-# OS specific files
-.DS_Store
-Thumbs.db
 *.bak
-*~
+
 
 # Jupyter Notebook
 .ipynb_checkpoints
+tempCodeRunnerFile.sh

@@ -1,0 +1,1 @@
+direction_x,direction_y,food_distance_x,food_distance_y,wall_distance_up,wall_distance_right,wall_distance_down,wall_distance_left,self_collision_distance,hunter_distance,hunter_vec_x,hunter_vec_y,is_hunter,size_advantage,starvation_level,action_taken
