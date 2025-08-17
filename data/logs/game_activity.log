@@ -3206,3 +3206,1223 @@
 2025-08-15 18:42:07,083,INFO,GAME_SHUTDOWN
 2025-08-15 18:42:07,083,INFO,DEATH,snake_id=db1c5690,cause=unknown
 2025-08-15 18:42:07,084,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 18:48:37,307,INFO,GAME_START,SNAIKS game session started
+2025-08-15 18:48:38,592,INFO,SPAWN,snake_id=8926f70d,position=(691.1,126.3) type=normal
+2025-08-15 18:48:38,592,INFO,FOOD_SPAWN,type=normal position=(1142.2,154.4)
+2025-08-15 18:48:38,592,INFO,FOOD_SPAWN,type=normal position=(1059.4,304.2)
+2025-08-15 18:48:38,593,INFO,FOOD_SPAWN,type=normal position=(1174.1,180.0)
+2025-08-15 18:48:38,593,INFO,FOOD_SPAWN,type=normal position=(715.2,497.3)
+2025-08-15 18:48:38,593,INFO,FOOD_SPAWN,type=shrink position=(979.9,430.7)
+2025-08-15 18:48:38,593,INFO,FOOD_SPAWN,type=normal position=(420.5,339.1)
+2025-08-15 18:48:38,594,INFO,FOOD_SPAWN,type=normal position=(87.7,539.1)
+2025-08-15 18:48:38,595,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 18:48:40,606,INFO,FOOD_SPAWN,type=speed_boost position=(1137.5,559.4)
+2025-08-15 18:48:42,614,INFO,FOOD_SPAWN,type=normal position=(653.5,369.4)
+2025-08-15 18:48:44,615,INFO,FOOD_SPAWN,type=normal position=(535.2,584.0)
+2025-08-15 18:48:44,857,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=4
+2025-08-15 18:48:46,630,INFO,FOOD_SPAWN,type=normal position=(973.9,629.9)
+2025-08-15 18:48:47,678,INFO,PERFORMANCE,avg_fps=62.4 entities=11 frame_time=16.01ms
+2025-08-15 18:48:48,638,INFO,FOOD_SPAWN,type=speed_boost position=(935.7,269.2)
+2025-08-15 18:48:49,157,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=5
+2025-08-15 18:48:50,648,INFO,FOOD_SPAWN,type=speed_boost position=(650.1,72.2)
+2025-08-15 18:48:51,742,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=6
+2025-08-15 18:48:52,664,INFO,FOOD_SPAWN,type=normal position=(946.7,434.1)
+2025-08-15 18:48:54,665,INFO,FOOD_SPAWN,type=normal position=(421.6,629.1)
+2025-08-15 18:48:55,397,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=7
+2025-08-15 18:48:56,666,INFO,FOOD_SPAWN,type=normal position=(371.1,770.7)
+2025-08-15 18:48:57,625,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=8
+2025-08-15 18:48:57,754,INFO,PERFORMANCE,avg_fps=62.1 entities=12 frame_time=16.11ms
+2025-08-15 18:48:58,678,INFO,FOOD_SPAWN,type=normal position=(311.0,792.7)
+2025-08-15 18:49:00,365,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=9
+2025-08-15 18:49:00,383,INFO,HUNTER_TRANSFORM,snake_id=8926f70d,position=(374.0,758.0) size=9
+2025-08-15 18:49:00,689,INFO,FOOD_SPAWN,type=normal position=(1058.6,339.5)
+2025-08-15 18:49:01,538,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=10
+2025-08-15 18:49:02,692,INFO,FOOD_SPAWN,type=normal position=(210.8,659.2)
+2025-08-15 18:49:04,659,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=11
+2025-08-15 18:49:04,709,INFO,FOOD_SPAWN,type=normal position=(428.1,640.9)
+2025-08-15 18:49:06,721,INFO,FOOD_SPAWN,type=normal position=(476.0,582.4)
+2025-08-15 18:49:07,808,INFO,PERFORMANCE,avg_fps=61.6 entities=14 frame_time=16.25ms
+2025-08-15 18:49:07,856,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=12
+2025-08-15 18:49:08,736,INFO,FOOD_SPAWN,type=speed_boost position=(189.8,511.1)
+2025-08-15 18:49:10,070,INFO,EAT_FOOD,snake_id=8926f70d,food_type=1 new_size=13
+2025-08-15 18:49:10,737,INFO,FOOD_SPAWN,type=normal position=(323.4,696.0)
+2025-08-15 18:49:12,739,INFO,FOOD_SPAWN,type=normal position=(1048.0,778.3)
+2025-08-15 18:49:14,386,INFO,EAT_FOOD,snake_id=8926f70d,food_type=0 new_size=14
+2025-08-15 18:49:14,753,INFO,FOOD_SPAWN,type=normal position=(378.2,193.5)
+2025-08-15 18:49:16,329,INFO,GAME_SHUTDOWN
+2025-08-15 18:49:16,329,INFO,DEATH,snake_id=8926f70d,cause=unknown
+2025-08-15 18:49:16,330,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 20:35:34,096,INFO,GAME_START,SNAIKS game session started
+2025-08-15 20:35:35,400,INFO,SPAWN,snake_id=d3446118,position=(526.8,423.5) type=normal
+2025-08-15 20:35:35,400,INFO,FOOD_SPAWN,type=normal position=(426.9,619.1)
+2025-08-15 20:35:35,400,INFO,FOOD_SPAWN,type=normal position=(423.2,748.6)
+2025-08-15 20:35:35,400,INFO,FOOD_SPAWN,type=normal position=(599.7,654.2)
+2025-08-15 20:35:35,400,INFO,FOOD_SPAWN,type=normal position=(887.0,514.0)
+2025-08-15 20:35:35,401,INFO,FOOD_SPAWN,type=normal position=(477.0,781.8)
+2025-08-15 20:35:35,401,INFO,FOOD_SPAWN,type=speed_boost position=(330.4,624.7)
+2025-08-15 20:35:35,401,INFO,FOOD_SPAWN,type=normal position=(494.0,682.5)
+2025-08-15 20:35:35,401,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 20:35:37,404,INFO,FOOD_SPAWN,type=normal position=(991.7,531.8)
+2025-08-15 20:35:39,418,INFO,FOOD_SPAWN,type=normal position=(866.5,394.5)
+2025-08-15 20:35:39,434,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=4
+2025-08-15 20:35:41,160,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=5
+2025-08-15 20:35:41,427,INFO,FOOD_SPAWN,type=normal position=(328.4,789.9)
+2025-08-15 20:35:42,993,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=6
+2025-08-15 20:35:43,443,INFO,FOOD_SPAWN,type=normal position=(53.1,758.6)
+2025-08-15 20:35:44,210,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=7
+2025-08-15 20:35:44,462,INFO,PERFORMANCE,avg_fps=60.0 entities=8 frame_time=16.67ms
+2025-08-15 20:35:45,443,INFO,FOOD_SPAWN,type=normal position=(854.8,652.3)
+2025-08-15 20:35:47,010,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=8
+2025-08-15 20:35:47,451,INFO,FOOD_SPAWN,type=normal position=(723.4,718.9)
+2025-08-15 20:35:49,466,INFO,FOOD_SPAWN,type=normal position=(486.1,519.0)
+2025-08-15 20:35:50,129,INFO,EAT_FOOD,snake_id=d3446118,food_type=1 new_size=9
+2025-08-15 20:35:50,146,INFO,HUNTER_TRANSFORM,snake_id=d3446118,position=(329.0,637.0) size=9
+2025-08-15 20:35:51,478,INFO,FOOD_SPAWN,type=normal position=(88.5,745.4)
+2025-08-15 20:35:53,492,INFO,FOOD_SPAWN,type=normal position=(972.3,663.5)
+2025-08-15 20:35:53,644,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=10
+2025-08-15 20:35:54,577,INFO,PERFORMANCE,avg_fps=59.7 entities=10 frame_time=16.75ms
+2025-08-15 20:35:54,848,INFO,SPAWN,snake_id=b3ed9123,position=(848.8,153.3) type=normal
+2025-08-15 20:35:55,493,INFO,FOOD_SPAWN,type=normal position=(106.8,128.3)
+2025-08-15 20:35:56,020,INFO,SPAWN,snake_id=581a7071,position=(847.6,656.3) type=normal
+2025-08-15 20:35:56,020,INFO,EAT_FOOD,snake_id=581a7071,food_type=0 new_size=4
+2025-08-15 20:35:56,970,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=11
+2025-08-15 20:35:57,497,INFO,FOOD_SPAWN,type=normal position=(561.2,449.2)
+2025-08-15 20:35:58,378,INFO,EAT_FOOD,snake_id=581a7071,food_type=0 new_size=5
+2025-08-15 20:35:59,381,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=4
+2025-08-15 20:35:59,500,INFO,FOOD_SPAWN,type=normal position=(1169.7,66.7)
+2025-08-15 20:35:59,585,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=12
+2025-08-15 20:36:00,902,INFO,EAT_FOOD,snake_id=581a7071,food_type=0 new_size=6
+2025-08-15 20:36:01,512,INFO,FOOD_SPAWN,type=normal position=(1055.8,443.6)
+2025-08-15 20:36:01,648,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=5
+2025-08-15 20:36:03,516,INFO,FOOD_SPAWN,type=normal position=(306.2,20.9)
+2025-08-15 20:36:04,108,INFO,EAT_FOOD,snake_id=581a7071,food_type=0 new_size=7
+2025-08-15 20:36:04,621,INFO,PERFORMANCE,avg_fps=59.5 entities=9 frame_time=16.79ms
+2025-08-15 20:36:05,518,INFO,FOOD_SPAWN,type=normal position=(550.7,90.3)
+2025-08-15 20:36:07,023,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=13
+2025-08-15 20:36:07,530,INFO,FOOD_SPAWN,type=normal position=(966.9,214.6)
+2025-08-15 20:36:09,532,INFO,FOOD_SPAWN,type=normal position=(1067.6,722.9)
+2025-08-15 20:36:09,650,INFO,STARVATION_WARNING,snake_id=b3ed9123,time_without_food=8.0
+2025-08-15 20:36:10,073,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=6
+2025-08-15 20:36:11,548,INFO,FOOD_SPAWN,type=normal position=(780.5,418.0)
+2025-08-15 20:36:12,125,INFO,STARVATION_WARNING,snake_id=581a7071,time_without_food=8.0
+2025-08-15 20:36:13,552,INFO,FOOD_SPAWN,type=normal position=(931.5,579.8)
+2025-08-15 20:36:13,655,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=14
+2025-08-15 20:36:14,113,INFO,DEATH,snake_id=581a7071,cause=starvation
+2025-08-15 20:36:14,692,INFO,PERFORMANCE,avg_fps=59.4 entities=9 frame_time=16.85ms
+2025-08-15 20:36:14,807,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=7
+2025-08-15 20:36:15,553,INFO,FOOD_SPAWN,type=normal position=(409.9,637.8)
+2025-08-15 20:36:17,555,INFO,FOOD_SPAWN,type=normal position=(1148.6,397.5)
+2025-08-15 20:36:18,420,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=15
+2025-08-15 20:36:19,556,INFO,FOOD_SPAWN,type=normal position=(538.8,513.8)
+2025-08-15 20:36:21,560,INFO,FOOD_SPAWN,type=normal position=(1069.9,133.2)
+2025-08-15 20:36:22,237,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=8
+2025-08-15 20:36:22,661,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=16
+2025-08-15 20:36:23,576,INFO,FOOD_SPAWN,type=normal position=(659.3,627.8)
+2025-08-15 20:36:24,800,INFO,PERFORMANCE,avg_fps=59.2 entities=9 frame_time=16.88ms
+2025-08-15 20:36:24,815,INFO,SPAWN,snake_id=566b5315,position=(767.9,382.7) type=normal
+2025-08-15 20:36:25,500,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=4
+2025-08-15 20:36:25,586,INFO,FOOD_SPAWN,type=normal position=(243.3,621.2)
+2025-08-15 20:36:26,345,INFO,SPAWN,snake_id=f83e6c85,position=(705.4,550.1) type=normal
+2025-08-15 20:36:27,408,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=9
+2025-08-15 20:36:27,423,INFO,HUNTER_TRANSFORM,snake_id=b3ed9123,position=(1073.0,145.0) size=9
+2025-08-15 20:36:27,589,INFO,FOOD_SPAWN,type=normal position=(899.9,44.0)
+2025-08-15 20:36:28,024,INFO,EAT_FOOD,snake_id=f83e6c85,food_type=0 new_size=4
+2025-08-15 20:36:29,600,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=5
+2025-08-15 20:36:29,600,INFO,FOOD_SPAWN,type=normal position=(867.7,15.7)
+2025-08-15 20:36:30,666,INFO,STARVATION_WARNING,snake_id=d3446118,time_without_food=8.0
+2025-08-15 20:36:31,118,INFO,EAT_FOOD,snake_id=f83e6c85,food_type=0 new_size=5
+2025-08-15 20:36:31,168,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=10
+2025-08-15 20:36:31,601,INFO,FOOD_SPAWN,type=immunity position=(103.0,463.8)
+2025-08-15 20:36:31,970,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=17
+2025-08-15 20:36:31,971,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=11
+2025-08-15 20:36:33,243,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=6
+2025-08-15 20:36:33,606,INFO,FOOD_SPAWN,type=normal position=(1064.1,171.9)
+2025-08-15 20:36:34,890,INFO,PERFORMANCE,avg_fps=59.6 entities=7 frame_time=16.78ms
+2025-08-15 20:36:35,613,INFO,FOOD_SPAWN,type=slow position=(1090.6,520.5)
+2025-08-15 20:36:37,430,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=12
+2025-08-15 20:36:37,479,INFO,EAT_FOOD,snake_id=566b5315,food_type=2 new_size=7
+2025-08-15 20:36:37,630,INFO,FOOD_SPAWN,type=normal position=(309.4,110.1)
+2025-08-15 20:36:39,120,INFO,STARVATION_WARNING,snake_id=f83e6c85,time_without_food=8.0
+2025-08-15 20:36:39,643,INFO,FOOD_SPAWN,type=normal position=(775.8,732.8)
+2025-08-15 20:36:39,977,INFO,STARVATION_WARNING,snake_id=d3446118,time_without_food=8.0
+2025-08-15 20:36:41,122,INFO,DEATH,snake_id=f83e6c85,cause=starvation
+2025-08-15 20:36:41,405,INFO,EAT_FOOD,snake_id=d3446118,food_type=0 new_size=18
+2025-08-15 20:36:41,653,INFO,FOOD_SPAWN,type=normal position=(698.7,302.0)
+2025-08-15 20:36:43,657,INFO,FOOD_SPAWN,type=normal position=(1174.2,364.4)
+2025-08-15 20:36:44,796,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=8
+2025-08-15 20:36:44,983,INFO,PERFORMANCE,avg_fps=59.7 entities=7 frame_time=16.76ms
+2025-08-15 20:36:45,382,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=13
+2025-08-15 20:36:45,666,INFO,FOOD_SPAWN,type=shrink position=(608.6,285.6)
+2025-08-15 20:36:46,986,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=5 new_size=11
+2025-08-15 20:36:47,669,INFO,FOOD_SPAWN,type=normal position=(967.8,119.9)
+2025-08-15 20:36:47,836,INFO,EAT_FOOD,snake_id=d3446118,food_type=3 new_size=19
+2025-08-15 20:36:49,677,INFO,FOOD_SPAWN,type=normal position=(825.0,696.8)
+2025-08-15 20:36:51,687,INFO,FOOD_SPAWN,type=normal position=(524.4,690.9)
+2025-08-15 20:36:52,597,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=9
+2025-08-15 20:36:52,614,INFO,HUNTER_TRANSFORM,snake_id=566b5315,position=(829.0,685.0) size=9
+2025-08-15 20:36:53,381,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=12
+2025-08-15 20:36:53,463,INFO,SPAWN,snake_id=9bc75be1,position=(306.2,444.3) type=normal
+2025-08-15 20:36:53,701,INFO,FOOD_SPAWN,type=immunity position=(837.7,100.6)
+2025-08-15 20:36:55,086,INFO,PERFORMANCE,avg_fps=59.7 entities=8 frame_time=16.74ms
+2025-08-15 20:36:55,702,INFO,FOOD_SPAWN,type=normal position=(1115.1,216.2)
+2025-08-15 20:36:55,837,INFO,STARVATION_WARNING,snake_id=d3446118,time_without_food=8.0
+2025-08-15 20:36:57,707,INFO,FOOD_SPAWN,type=normal position=(441.9,301.7)
+2025-08-15 20:36:57,838,INFO,DEATH,snake_id=d3446118,cause=starvation
+2025-08-15 20:36:59,717,INFO,FOOD_SPAWN,type=growth position=(447.9,729.5)
+2025-08-15 20:36:59,901,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=10
+2025-08-15 20:37:01,182,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=13
+2025-08-15 20:37:01,475,INFO,STARVATION_WARNING,snake_id=9bc75be1,time_without_food=8.0
+2025-08-15 20:37:01,674,INFO,EAT_FOOD,snake_id=566b5315,food_type=4 new_size=13
+2025-08-15 20:37:01,726,INFO,FOOD_SPAWN,type=growth position=(261.1,698.3)
+2025-08-15 20:37:03,473,INFO,DEATH,snake_id=9bc75be1,cause=starvation
+2025-08-15 20:37:03,736,INFO,FOOD_SPAWN,type=normal position=(632.9,124.3)
+2025-08-15 20:37:04,769,INFO,SPAWN,snake_id=35e8143f,position=(415.9,376.9) type=normal
+2025-08-15 20:37:05,159,INFO,PERFORMANCE,avg_fps=60.0 entities=9 frame_time=16.68ms
+2025-08-15 20:37:05,223,INFO,SPAWN,snake_id=6a52a781,position=(693.8,125.6) type=normal
+2025-08-15 20:37:05,751,INFO,FOOD_SPAWN,type=normal position=(548.7,490.8)
+2025-08-15 20:37:06,116,INFO,SPAWN,snake_id=5bc3257e,position=(168.3,316.1) type=normal
+2025-08-15 20:37:06,347,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=4
+2025-08-15 20:37:06,479,INFO,EAT_FOOD,snake_id=566b5315,food_type=4 new_size=16
+2025-08-15 20:37:07,767,INFO,FOOD_SPAWN,type=normal position=(595.0,349.4)
+2025-08-15 20:37:09,182,INFO,STARVATION_WARNING,snake_id=b3ed9123,time_without_food=8.0
+2025-08-15 20:37:09,645,INFO,EAT_FOOD,snake_id=b3ed9123,food_type=0 new_size=14
+2025-08-15 20:37:09,775,INFO,FOOD_SPAWN,type=normal position=(1117.7,238.1)
+2025-08-15 20:37:10,174,INFO,EAT_FOOD,snake_id=6a52a781,food_type=3 new_size=5
+2025-08-15 20:37:11,783,INFO,FOOD_SPAWN,type=normal position=(806.0,120.7)
+2025-08-15 20:37:12,591,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=6
+2025-08-15 20:37:12,774,INFO,STARVATION_WARNING,snake_id=35e8143f,time_without_food=8.0
+2025-08-15 20:37:13,792,INFO,FOOD_SPAWN,type=normal position=(174.8,298.8)
+2025-08-15 20:37:14,126,INFO,STARVATION_WARNING,snake_id=5bc3257e,time_without_food=8.0
+2025-08-15 20:37:14,491,INFO,STARVATION_WARNING,snake_id=566b5315,time_without_food=8.0
+2025-08-15 20:37:14,726,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=17
+2025-08-15 20:37:14,774,INFO,DEATH,snake_id=35e8143f,cause=starvation
+2025-08-15 20:37:15,229,INFO,PERFORMANCE,avg_fps=60.2 entities=8 frame_time=16.62ms
+2025-08-15 20:37:15,644,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=7
+2025-08-15 20:37:15,792,INFO,FOOD_SPAWN,type=normal position=(1111.8,747.9)
+2025-08-15 20:37:16,126,INFO,DEATH,snake_id=5bc3257e,cause=starvation
+2025-08-15 20:37:17,658,INFO,STARVATION_WARNING,snake_id=b3ed9123,time_without_food=8.0
+2025-08-15 20:37:17,793,INFO,FOOD_SPAWN,type=normal position=(1069.7,706.8)
+2025-08-15 20:37:19,653,INFO,DEATH,snake_id=b3ed9123,cause=starvation
+2025-08-15 20:37:19,806,INFO,FOOD_SPAWN,type=normal position=(359.8,276.5)
+2025-08-15 20:37:21,533,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=18
+2025-08-15 20:37:21,668,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=8
+2025-08-15 20:37:21,820,INFO,FOOD_SPAWN,type=growth position=(1055.9,63.7)
+2025-08-15 20:37:22,056,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=9
+2025-08-15 20:37:22,072,INFO,HUNTER_TRANSFORM,snake_id=6a52a781,position=(1117.0,225.0) size=9
+2025-08-15 20:37:23,826,INFO,FOOD_SPAWN,type=normal position=(1099.6,160.6)
+2025-08-15 20:37:23,843,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=10
+2025-08-15 20:37:25,064,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=19
+2025-08-15 20:37:25,332,INFO,PERFORMANCE,avg_fps=60.3 entities=5 frame_time=16.57ms
+2025-08-15 20:37:25,515,INFO,EAT_FOOD,snake_id=6a52a781,food_type=4 new_size=13
+2025-08-15 20:37:25,840,INFO,FOOD_SPAWN,type=speed_boost position=(468.9,720.2)
+2025-08-15 20:37:27,841,INFO,FOOD_SPAWN,type=normal position=(1146.8,330.8)
+2025-08-15 20:37:29,849,INFO,FOOD_SPAWN,type=normal position=(168.3,137.3)
+2025-08-15 20:37:30,947,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=14
+2025-08-15 20:37:31,857,INFO,FOOD_SPAWN,type=normal position=(367.5,634.2)
+2025-08-15 20:37:32,683,INFO,EAT_FOOD,snake_id=566b5315,food_type=0 new_size=20
+2025-08-15 20:37:33,100,INFO,SPAWN,snake_id=7074f994,position=(135.9,538.8) type=normal
+2025-08-15 20:37:33,495,INFO,SPAWN,snake_id=d0e09d1d,position=(1058.0,248.0) type=normal
+2025-08-15 20:37:33,873,INFO,FOOD_SPAWN,type=normal position=(176.7,108.4)
+2025-08-15 20:37:34,059,INFO,SPAWN,snake_id=c020d120,position=(477.1,526.8) type=normal
+2025-08-15 20:37:35,106,INFO,EAT_FOOD,snake_id=566b5315,food_type=1 new_size=21
+2025-08-15 20:37:35,424,INFO,PERFORMANCE,avg_fps=60.1 entities=9 frame_time=16.64ms
+2025-08-15 20:37:35,890,INFO,FOOD_SPAWN,type=normal position=(829.7,668.0)
+2025-08-15 20:37:36,754,INFO,SPAWN,snake_id=de2e2a09,position=(948.8,490.4) type=normal
+2025-08-15 20:37:37,662,INFO,SPAWN,snake_id=ed004bdb,position=(624.8,293.6) type=normal
+2025-08-15 20:37:37,897,INFO,FOOD_SPAWN,type=slow position=(639.0,469.3)
+2025-08-15 20:37:37,929,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=15
+2025-08-15 20:37:38,362,INFO,SPAWN,snake_id=7c014475,position=(716.1,168.0) type=normal
+2025-08-15 20:37:38,990,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=16
+2025-08-15 20:37:39,158,INFO,SPAWN,snake_id=ce699056,position=(342.7,221.3) type=normal
+2025-08-15 20:37:39,905,INFO,FOOD_SPAWN,type=normal position=(1027.0,751.5)
+2025-08-15 20:37:39,989,INFO,SPAWN,snake_id=abbd2c9f,position=(729.7,123.2) type=normal
+2025-08-15 20:37:40,687,INFO,EAT_FOOD,snake_id=6a52a781,food_type=0 new_size=17
+2025-08-15 20:37:40,703,INFO,EAT_FOOD,snake_id=de2e2a09,food_type=0 new_size=4
+2025-08-15 20:37:40,820,INFO,SPAWN,snake_id=663cdd42,position=(318.8,200.8) type=normal
+2025-08-15 20:37:41,115,INFO,STARVATION_WARNING,snake_id=7074f994,time_without_food=8.0
+2025-08-15 20:37:41,497,INFO,STARVATION_WARNING,snake_id=d0e09d1d,time_without_food=8.0
+2025-08-15 20:37:41,677,INFO,SPAWN,snake_id=b8fbcd41,position=(822.5,363.4) type=normal
+2025-08-15 20:37:41,909,INFO,FOOD_SPAWN,type=normal position=(273.7,116.2)
+2025-08-15 20:37:42,026,INFO,EAT_FOOD,snake_id=566b5315,food_type=2 new_size=22
+2025-08-15 20:37:42,074,INFO,STARVATION_WARNING,snake_id=c020d120,time_without_food=8.0
+2025-08-15 20:37:42,740,INFO,EAT_FOOD,snake_id=ce699056,food_type=0 new_size=4
+2025-08-15 20:37:43,088,INFO,EAT_FOOD,snake_id=663cdd42,food_type=0 new_size=4
+2025-08-15 20:37:43,105,INFO,DEATH,snake_id=7074f994,cause=starvation
+2025-08-15 20:37:43,306,INFO,EAT_FOOD,snake_id=ce699056,food_type=0 new_size=5
+2025-08-15 20:37:43,506,INFO,DEATH,snake_id=d0e09d1d,cause=starvation
+2025-08-15 20:37:43,914,INFO,FOOD_SPAWN,type=normal position=(354.1,142.8)
+2025-08-15 20:37:44,064,INFO,DEATH,snake_id=c020d120,cause=starvation
+2025-08-15 20:37:45,520,INFO,PERFORMANCE,avg_fps=60.0 entities=10 frame_time=16.65ms
+2025-08-15 20:37:45,665,INFO,STARVATION_WARNING,snake_id=ed004bdb,time_without_food=8.0
+2025-08-15 20:37:45,931,INFO,FOOD_SPAWN,type=normal position=(293.4,559.4)
+2025-08-15 20:37:45,962,INFO,EAT_FOOD,snake_id=663cdd42,food_type=0 new_size=5
+2025-08-15 20:37:46,373,INFO,STARVATION_WARNING,snake_id=7c014475,time_without_food=8.0
+2025-08-15 20:37:47,663,INFO,DEATH,snake_id=ed004bdb,cause=starvation
+2025-08-15 20:37:47,946,INFO,FOOD_SPAWN,type=immunity position=(870.8,5.5)
+2025-08-15 20:37:47,996,INFO,STARVATION_WARNING,snake_id=abbd2c9f,time_without_food=8.0
+2025-08-15 20:37:48,363,INFO,DEATH,snake_id=7c014475,cause=starvation
+2025-08-15 20:37:48,697,INFO,STARVATION_WARNING,snake_id=6a52a781,time_without_food=8.0
+2025-08-15 20:37:48,713,INFO,STARVATION_WARNING,snake_id=de2e2a09,time_without_food=8.0
+2025-08-15 20:37:49,463,INFO,EAT_FOOD,snake_id=b8fbcd41,food_type=3 new_size=4
+2025-08-15 20:37:49,959,INFO,FOOD_SPAWN,type=growth position=(932.0,489.9)
+2025-08-15 20:37:49,992,INFO,DEATH,snake_id=abbd2c9f,cause=starvation
+2025-08-15 20:37:50,040,INFO,STARVATION_WARNING,snake_id=566b5315,time_without_food=8.0
+2025-08-15 20:37:50,696,INFO,DEATH,snake_id=6a52a781,cause=starvation
+2025-08-15 20:37:50,712,INFO,DEATH,snake_id=de2e2a09,cause=starvation
+2025-08-15 20:37:51,308,INFO,STARVATION_WARNING,snake_id=ce699056,time_without_food=8.0
+2025-08-15 20:37:51,970,INFO,FOOD_SPAWN,type=normal position=(626.3,6.9)
+2025-08-15 20:37:52,038,INFO,DEATH,snake_id=566b5315,cause=starvation
+2025-08-15 20:37:53,309,INFO,DEATH,snake_id=ce699056,cause=starvation
+2025-08-15 20:37:53,728,INFO,EAT_FOOD,snake_id=663cdd42,food_type=0 new_size=6
+2025-08-15 20:37:53,976,INFO,FOOD_SPAWN,type=normal position=(134.5,596.6)
+2025-08-15 20:45:10,613,INFO,STARVATION_WARNING,snake_id=663cdd42,time_without_food=436.9
+2025-08-15 20:45:10,629,INFO,DEATH,snake_id=663cdd42,cause=starvation
+2025-08-15 20:45:10,629,INFO,STARVATION_WARNING,snake_id=b8fbcd41,time_without_food=441.2
+2025-08-15 20:45:10,630,INFO,DEATH,snake_id=b8fbcd41,cause=starvation
+2025-08-15 20:45:10,634,INFO,FOOD_SPAWN,type=normal position=(769.4,174.9)
+2025-08-15 20:45:10,671,INFO,PERFORMANCE,avg_fps=60.0 entities=1 frame_time=16.66ms
+2025-08-15 20:45:11,075,INFO,SPAWN,snake_id=6747bc05,position=(588.3,145.1) type=normal
+2025-08-15 20:45:49,824,INFO,STARVATION_WARNING,snake_id=6747bc05,time_without_food=38.7
+2025-08-15 20:45:49,824,INFO,DEATH,snake_id=6747bc05,cause=starvation
+2025-08-15 20:45:49,824,INFO,FOOD_SPAWN,type=normal position=(356.7,319.9)
+2025-08-15 20:45:49,828,INFO,PERFORMANCE,avg_fps=60.0 entities=1 frame_time=16.67ms
+2025-08-15 21:01:56,939,INFO,FOOD_SPAWN,type=normal position=(1156.4,790.6)
+2025-08-15 21:01:56,987,INFO,PERFORMANCE,avg_fps=59.9 entities=1 frame_time=16.70ms
+2025-08-15 21:01:57,043,INFO,SPAWN,snake_id=96c0e1a1,position=(398.0,492.8) type=normal
+2025-08-15 21:01:58,926,INFO,FOOD_SPAWN,type=normal position=(343.4,146.9)
+2025-08-15 21:02:00,935,INFO,FOOD_SPAWN,type=normal position=(821.7,137.4)
+2025-08-15 21:02:41,690,INFO,GAME_SHUTDOWN
+2025-08-15 21:02:41,691,INFO,DEATH,snake_id=96c0e1a1,cause=unknown
+2025-08-15 21:02:41,693,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:04:01,005,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:04:01,285,INFO,SPAWN,snake_id=7fc0e2fe,position=(774.0,467.5) type=normal
+2025-08-15 21:04:01,285,INFO,FOOD_SPAWN,type=normal position=(994.9,718.7)
+2025-08-15 21:04:01,285,INFO,FOOD_SPAWN,type=normal position=(210.0,343.9)
+2025-08-15 21:04:01,286,INFO,FOOD_SPAWN,type=normal position=(207.8,589.3)
+2025-08-15 21:04:01,286,INFO,FOOD_SPAWN,type=normal position=(220.5,342.2)
+2025-08-15 21:04:01,286,INFO,FOOD_SPAWN,type=normal position=(751.0,707.8)
+2025-08-15 21:04:01,286,INFO,FOOD_SPAWN,type=slow position=(423.0,174.2)
+2025-08-15 21:04:01,286,INFO,FOOD_SPAWN,type=normal position=(940.2,416.9)
+2025-08-15 21:04:01,287,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:04:03,291,INFO,FOOD_SPAWN,type=normal position=(1068.0,36.1)
+2025-08-15 21:04:04,417,INFO,SPAWN,snake_id=86fb6753,position=(1064.3,171.8) type=normal
+2025-08-15 21:04:05,307,INFO,FOOD_SPAWN,type=normal position=(382.3,210.6)
+2025-08-15 21:04:07,323,INFO,FOOD_SPAWN,type=growth position=(1105.9,114.9)
+2025-08-15 21:04:09,290,INFO,STARVATION_WARNING,snake_id=7fc0e2fe,time_without_food=8.0
+2025-08-15 21:04:09,323,INFO,FOOD_SPAWN,type=normal position=(792.0,371.4)
+2025-08-15 21:04:11,297,INFO,DEATH,snake_id=7fc0e2fe,cause=starvation
+2025-08-15 21:04:11,330,INFO,FOOD_SPAWN,type=normal position=(872.6,717.2)
+2025-08-15 21:04:11,384,INFO,PERFORMANCE,avg_fps=60.7 entities=13 frame_time=16.47ms
+2025-08-15 21:04:12,419,INFO,STARVATION_WARNING,snake_id=86fb6753,time_without_food=8.0
+2025-08-15 21:04:13,346,INFO,FOOD_SPAWN,type=normal position=(322.0,507.9)
+2025-08-15 21:04:14,426,INFO,DEATH,snake_id=86fb6753,cause=starvation
+2025-08-15 21:04:15,352,INFO,FOOD_SPAWN,type=normal position=(1169.9,517.2)
+2025-08-15 21:04:16,445,INFO,SPAWN,snake_id=57dc46cb,position=(766.4,556.4) type=normal
+2025-08-15 21:04:17,366,INFO,FOOD_SPAWN,type=normal position=(1108.5,585.7)
+2025-08-15 21:04:19,617,INFO,GAME_SHUTDOWN
+2025-08-15 21:04:19,617,INFO,DEATH,snake_id=57dc46cb,cause=unknown
+2025-08-15 21:04:19,619,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:05:19,054,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:05:19,243,INFO,SPAWN,snake_id=2d5d7bd1,position=(412.1,162.2) type=normal
+2025-08-15 21:05:19,244,INFO,FOOD_SPAWN,type=normal position=(950.9,334.1)
+2025-08-15 21:05:19,244,INFO,FOOD_SPAWN,type=normal position=(31.1,679.4)
+2025-08-15 21:05:19,244,INFO,FOOD_SPAWN,type=normal position=(579.5,561.5)
+2025-08-15 21:05:19,244,INFO,FOOD_SPAWN,type=normal position=(828.4,491.1)
+2025-08-15 21:05:19,244,INFO,FOOD_SPAWN,type=shrink position=(640.1,482.0)
+2025-08-15 21:05:19,245,INFO,FOOD_SPAWN,type=normal position=(98.1,165.8)
+2025-08-15 21:05:19,245,INFO,FOOD_SPAWN,type=normal position=(675.9,346.0)
+2025-08-15 21:05:19,245,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:05:21,254,INFO,FOOD_SPAWN,type=normal position=(966.0,685.1)
+2025-08-15 21:05:22,555,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=4
+2025-08-15 21:05:23,260,INFO,FOOD_SPAWN,type=normal position=(116.6,591.9)
+2025-08-15 21:05:25,271,INFO,FOOD_SPAWN,type=normal position=(390.9,760.5)
+2025-08-15 21:05:26,933,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=5
+2025-08-15 21:05:27,280,INFO,FOOD_SPAWN,type=normal position=(462.7,89.5)
+2025-08-15 21:05:28,364,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=6
+2025-08-15 21:05:29,284,INFO,FOOD_SPAWN,type=normal position=(251.3,377.9)
+2025-08-15 21:05:29,320,INFO,PERFORMANCE,avg_fps=61.2 entities=10 frame_time=16.35ms
+2025-08-15 21:05:31,294,INFO,FOOD_SPAWN,type=normal position=(867.1,743.4)
+2025-08-15 21:05:32,487,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=7
+2025-08-15 21:05:33,301,INFO,FOOD_SPAWN,type=normal position=(58.1,45.7)
+2025-08-15 21:05:35,199,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=8
+2025-08-15 21:05:35,315,INFO,FOOD_SPAWN,type=normal position=(977.7,27.0)
+2025-08-15 21:05:36,120,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=5 new_size=6
+2025-08-15 21:05:36,137,INFO,HUNTER_TRANSFORM,snake_id=2d5d7bd1,position=(631.0,488.0) size=6
+2025-08-15 21:05:36,205,INFO,SPAWN,snake_id=12a674ff,position=(249.7,200.4) type=normal
+2025-08-15 21:05:36,703,INFO,SPAWN,snake_id=4654e6d2,position=(628.5,659.7) type=normal
+2025-08-15 21:05:37,320,INFO,FOOD_SPAWN,type=normal position=(558.1,211.0)
+2025-08-15 21:05:37,453,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=7
+2025-08-15 21:05:37,566,INFO,SPAWN,snake_id=4a10547a,position=(762.9,283.6) type=normal
+2025-08-15 21:05:38,220,INFO,EAT_FOOD,snake_id=12a674ff,food_type=0 new_size=4
+2025-08-15 21:05:38,802,INFO,SPAWN,snake_id=9061804f,position=(606.9,291.8) type=normal
+2025-08-15 21:05:39,333,INFO,FOOD_SPAWN,type=normal position=(828.3,44.7)
+2025-08-15 21:05:39,399,INFO,PERFORMANCE,avg_fps=60.5 entities=14 frame_time=16.54ms
+2025-08-15 21:05:39,414,INFO,EAT_FOOD,snake_id=4654e6d2,food_type=0 new_size=4
+2025-08-15 21:05:40,026,INFO,EAT_FOOD,snake_id=9061804f,food_type=0 new_size=4
+2025-08-15 21:05:40,714,INFO,EAT_FOOD,snake_id=4654e6d2,food_type=0 new_size=5
+2025-08-15 21:05:41,347,INFO,FOOD_SPAWN,type=growth position=(52.3,218.7)
+2025-08-15 21:05:41,477,INFO,EAT_FOOD,snake_id=9061804f,food_type=0 new_size=5
+2025-08-15 21:05:42,898,INFO,EAT_FOOD,snake_id=4a10547a,food_type=4 new_size=6
+2025-08-15 21:05:43,298,INFO,EAT_FOOD,snake_id=4654e6d2,food_type=0 new_size=6
+2025-08-15 21:05:43,349,INFO,FOOD_SPAWN,type=normal position=(897.7,389.3)
+2025-08-15 21:05:44,161,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=8
+2025-08-15 21:05:44,648,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=7
+2025-08-15 21:05:45,200,INFO,PREDATION,snake_id=2d5d7bd1,target=4654e6d2 size_gain=1
+2025-08-15 21:05:45,200,INFO,DEATH,snake_id=4654e6d2,cause=unknown
+2025-08-15 21:05:45,353,INFO,FOOD_SPAWN,type=normal position=(256.9,582.0)
+2025-08-15 21:05:45,519,INFO,EAT_FOOD,snake_id=9061804f,food_type=0 new_size=6
+2025-08-15 21:05:46,233,INFO,STARVATION_WARNING,snake_id=12a674ff,time_without_food=8.0
+2025-08-15 21:05:46,400,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=10
+2025-08-15 21:05:46,902,INFO,EAT_FOOD,snake_id=9061804f,food_type=0 new_size=7
+2025-08-15 21:05:47,365,INFO,FOOD_SPAWN,type=normal position=(331.1,199.0)
+2025-08-15 21:05:48,230,INFO,DEATH,snake_id=12a674ff,cause=starvation
+2025-08-15 21:05:49,150,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=8
+2025-08-15 21:05:49,369,INFO,FOOD_SPAWN,type=normal position=(703.1,49.1)
+2025-08-15 21:05:49,487,INFO,PERFORMANCE,avg_fps=60.2 entities=5 frame_time=16.62ms
+2025-08-15 21:05:50,704,INFO,EAT_FOOD,snake_id=9061804f,food_type=0 new_size=8
+2025-08-15 21:05:51,376,INFO,FOOD_SPAWN,type=shrink position=(923.2,119.6)
+2025-08-15 21:05:52,022,INFO,PREDATION,snake_id=2d5d7bd1,target=9061804f size_gain=2
+2025-08-15 21:05:52,022,INFO,DEATH,snake_id=9061804f,cause=unknown
+2025-08-15 21:05:53,281,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=9
+2025-08-15 21:05:53,378,INFO,FOOD_SPAWN,type=normal position=(189.3,514.3)
+2025-08-15 21:05:54,406,INFO,STARVATION_WARNING,snake_id=2d5d7bd1,time_without_food=8.0
+2025-08-15 21:05:54,839,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=5 new_size=10
+2025-08-15 21:05:54,907,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=10
+2025-08-15 21:05:55,386,INFO,FOOD_SPAWN,type=normal position=(216.7,132.5)
+2025-08-15 21:05:57,397,INFO,FOOD_SPAWN,type=normal position=(12.9,261.6)
+2025-08-15 21:05:59,097,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=11
+2025-08-15 21:05:59,114,INFO,HUNTER_TRANSFORM,snake_id=4a10547a,position=(213.0,142.0) size=11
+2025-08-15 21:05:59,402,INFO,FOOD_SPAWN,type=normal position=(1132.6,777.4)
+2025-08-15 21:05:59,570,INFO,PERFORMANCE,avg_fps=60.0 entities=4 frame_time=16.66ms
+2025-08-15 21:06:01,413,INFO,FOOD_SPAWN,type=normal position=(545.4,39.1)
+2025-08-15 21:06:02,057,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=12
+2025-08-15 21:06:02,854,INFO,STARVATION_WARNING,snake_id=2d5d7bd1,time_without_food=8.0
+2025-08-15 21:06:03,419,INFO,FOOD_SPAWN,type=normal position=(1103.2,253.7)
+2025-08-15 21:06:03,943,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=11
+2025-08-15 21:06:05,434,INFO,FOOD_SPAWN,type=normal position=(888.0,62.3)
+2025-08-15 21:06:05,687,INFO,SPAWN,snake_id=e1382969,position=(139.4,587.4) type=normal
+2025-08-15 21:06:06,101,INFO,SPAWN,snake_id=d0268cf2,position=(683.6,164.8) type=normal
+2025-08-15 21:06:06,585,INFO,SPAWN,snake_id=4dfe2fa2,position=(680.6,567.9) type=normal
+2025-08-15 21:06:07,435,INFO,FOOD_SPAWN,type=normal position=(413.2,108.3)
+2025-08-15 21:06:09,442,INFO,FOOD_SPAWN,type=normal position=(677.0,590.6)
+2025-08-15 21:06:09,623,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=13
+2025-08-15 21:06:09,674,INFO,PERFORMANCE,avg_fps=60.0 entities=9 frame_time=16.65ms
+2025-08-15 21:06:11,450,INFO,FOOD_SPAWN,type=normal position=(236.6,757.1)
+2025-08-15 21:06:11,532,INFO,EAT_FOOD,snake_id=4dfe2fa2,food_type=0 new_size=4
+2025-08-15 21:06:11,945,INFO,STARVATION_WARNING,snake_id=2d5d7bd1,time_without_food=8.0
+2025-08-15 21:06:13,454,INFO,FOOD_SPAWN,type=normal position=(611.3,30.8)
+2025-08-15 21:06:13,486,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=12
+2025-08-15 21:06:13,703,INFO,STARVATION_WARNING,snake_id=e1382969,time_without_food=8.0
+2025-08-15 21:06:14,117,INFO,STARVATION_WARNING,snake_id=d0268cf2,time_without_food=8.0
+2025-08-15 21:06:15,017,INFO,EAT_FOOD,snake_id=d0268cf2,food_type=0 new_size=4
+2025-08-15 21:06:15,467,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=14
+2025-08-15 21:06:15,467,INFO,FOOD_SPAWN,type=normal position=(699.7,89.4)
+2025-08-15 21:06:15,699,INFO,DEATH,snake_id=e1382969,cause=starvation
+2025-08-15 21:06:17,228,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=15
+2025-08-15 21:06:17,476,INFO,FOOD_SPAWN,type=normal position=(209.5,745.7)
+2025-08-15 21:06:18,271,INFO,EAT_FOOD,snake_id=4dfe2fa2,food_type=0 new_size=5
+2025-08-15 21:06:19,082,INFO,EAT_FOOD,snake_id=4a10547a,food_type=0 new_size=16
+2025-08-15 21:06:19,489,INFO,FOOD_SPAWN,type=normal position=(353.6,147.6)
+2025-08-15 21:06:19,788,INFO,PERFORMANCE,avg_fps=60.1 entities=6 frame_time=16.64ms
+2025-08-15 21:06:20,018,INFO,EAT_FOOD,snake_id=d0268cf2,food_type=0 new_size=5
+2025-08-15 21:06:21,500,INFO,STARVATION_WARNING,snake_id=2d5d7bd1,time_without_food=8.0
+2025-08-15 21:06:21,500,INFO,FOOD_SPAWN,type=normal position=(1191.1,563.5)
+2025-08-15 21:06:22,649,INFO,EAT_FOOD,snake_id=2d5d7bd1,food_type=0 new_size=13
+2025-08-15 21:06:23,515,INFO,FOOD_SPAWN,type=normal position=(607.1,420.7)
+2025-08-15 21:06:24,779,INFO,SPAWN,snake_id=685ebedb,position=(1047.2,539.2) type=normal
+2025-08-15 21:06:25,261,INFO,SPAWN,snake_id=72231403,position=(205.6,483.3) type=normal
+2025-08-15 21:06:25,525,INFO,FOOD_SPAWN,type=normal position=(291.5,629.5)
+2025-08-15 21:06:26,280,INFO,STARVATION_WARNING,snake_id=4dfe2fa2,time_without_food=8.0
+2025-08-15 21:06:26,444,INFO,EAT_FOOD,snake_id=685ebedb,food_type=0 new_size=4
+2025-08-15 21:06:26,478,INFO,EAT_FOOD,snake_id=d0268cf2,food_type=0 new_size=6
+2025-08-15 21:06:27,095,INFO,STARVATION_WARNING,snake_id=4a10547a,time_without_food=8.0
+2025-08-15 21:06:27,428,INFO,EAT_FOOD,snake_id=72231403,food_type=0 new_size=4
+2025-08-15 21:06:27,531,INFO,FOOD_SPAWN,type=normal position=(424.6,27.5)
+2025-08-15 21:06:28,277,INFO,DEATH,snake_id=4dfe2fa2,cause=starvation
+2025-08-15 21:06:28,879,INFO,SPAWN,snake_id=099c90a8,position=(879.8,217.3) type=normal
+2025-08-15 21:06:29,097,INFO,DEATH,snake_id=4a10547a,cause=starvation
+2025-08-15 21:06:29,545,INFO,FOOD_SPAWN,type=immunity position=(86.3,778.9)
+2025-08-15 21:06:29,881,INFO,PERFORMANCE,avg_fps=60.0 entities=7 frame_time=16.65ms
+2025-08-15 21:06:30,659,INFO,STARVATION_WARNING,snake_id=2d5d7bd1,time_without_food=8.0
+2025-08-15 21:06:31,550,INFO,FOOD_SPAWN,type=speed_boost position=(528.7,494.8)
+2025-08-15 21:06:32,087,INFO,SPAWN,snake_id=52ab669a,position=(135.0,589.1) type=normal
+2025-08-15 21:06:32,665,INFO,DEATH,snake_id=2d5d7bd1,cause=starvation
+2025-08-15 21:06:32,847,INFO,SPAWN,snake_id=2938edfc,position=(329.0,517.4) type=normal
+2025-08-15 21:06:33,560,INFO,FOOD_SPAWN,type=normal position=(80.6,45.9)
+2025-08-15 21:06:33,741,INFO,EAT_FOOD,snake_id=72231403,food_type=3 new_size=5
+2025-08-15 21:06:33,792,INFO,EAT_FOOD,snake_id=099c90a8,food_type=0 new_size=4
+2025-08-15 21:06:34,451,INFO,STARVATION_WARNING,snake_id=685ebedb,time_without_food=8.0
+2025-08-15 21:06:34,484,INFO,STARVATION_WARNING,snake_id=d0268cf2,time_without_food=8.0
+2025-08-15 21:06:34,517,INFO,EAT_FOOD,snake_id=d0268cf2,food_type=1 new_size=7
+2025-08-15 21:06:35,566,INFO,FOOD_SPAWN,type=normal position=(116.3,46.3)
+2025-08-15 21:06:36,027,INFO,SPAWN,snake_id=3a4a3e1c,position=(1016.5,337.0) type=normal
+2025-08-15 21:06:36,446,INFO,DEATH,snake_id=685ebedb,cause=starvation
+2025-08-15 21:06:36,648,INFO,EAT_FOOD,snake_id=099c90a8,food_type=0 new_size=5
+2025-08-15 21:06:36,765,INFO,SPAWN,snake_id=53e4be3a,position=(460.8,310.4) type=normal
+2025-08-15 21:06:36,980,INFO,EAT_FOOD,snake_id=099c90a8,food_type=0 new_size=6
+2025-08-15 21:06:37,579,INFO,FOOD_SPAWN,type=immunity position=(274.0,193.3)
+2025-08-15 21:06:38,700,INFO,SPAWN,snake_id=48dd0543,position=(887.7,676.7) type=normal
+2025-08-15 21:06:39,147,INFO,EAT_FOOD,snake_id=d0268cf2,food_type=3 new_size=8
+2025-08-15 21:06:39,530,INFO,SPAWN,snake_id=f5a0406d,position=(195.6,452.4) type=normal
+2025-08-15 21:06:39,579,INFO,FOOD_SPAWN,type=normal position=(21.5,717.3)
+2025-08-15 21:06:39,966,INFO,PERFORMANCE,avg_fps=60.2 entities=10 frame_time=16.62ms
+2025-08-15 21:06:40,097,INFO,STARVATION_WARNING,snake_id=52ab669a,time_without_food=8.0
+2025-08-15 21:06:40,863,INFO,STARVATION_WARNING,snake_id=2938edfc,time_without_food=8.0
+2025-08-15 21:06:41,592,INFO,FOOD_SPAWN,type=normal position=(378.3,607.3)
+2025-08-15 21:06:41,742,INFO,STARVATION_WARNING,snake_id=72231403,time_without_food=8.0
+2025-08-15 21:06:42,092,INFO,DEATH,snake_id=52ab669a,cause=starvation
+2025-08-15 21:06:42,858,INFO,DEATH,snake_id=2938edfc,cause=starvation
+2025-08-15 21:06:42,925,INFO,EAT_FOOD,snake_id=f5a0406d,food_type=0 new_size=4
+2025-08-15 21:06:43,606,INFO,FOOD_SPAWN,type=normal position=(726.3,91.7)
+2025-08-15 21:06:43,755,INFO,DEATH,snake_id=72231403,cause=starvation
+2025-08-15 21:06:44,036,INFO,STARVATION_WARNING,snake_id=3a4a3e1c,time_without_food=8.0
+2025-08-15 21:06:44,104,INFO,EAT_FOOD,snake_id=48dd0543,food_type=0 new_size=4
+2025-08-15 21:06:44,779,INFO,STARVATION_WARNING,snake_id=53e4be3a,time_without_food=8.0
+2025-08-15 21:06:44,995,INFO,STARVATION_WARNING,snake_id=099c90a8,time_without_food=8.0
+2025-08-15 21:06:45,609,INFO,FOOD_SPAWN,type=normal position=(637.2,769.9)
+2025-08-15 21:06:46,028,INFO,DEATH,snake_id=3a4a3e1c,cause=starvation
+2025-08-15 21:06:46,776,INFO,DEATH,snake_id=53e4be3a,cause=starvation
+2025-08-15 21:06:46,993,INFO,DEATH,snake_id=099c90a8,cause=starvation
+2025-08-15 21:06:47,157,INFO,STARVATION_WARNING,snake_id=d0268cf2,time_without_food=8.0
+2025-08-15 21:06:47,622,INFO,FOOD_SPAWN,type=normal position=(260.3,469.3)
+2025-08-15 21:06:53,658,INFO,GAME_SHUTDOWN
+2025-08-15 21:06:53,658,INFO,DEATH,snake_id=d0268cf2,cause=unknown
+2025-08-15 21:06:53,658,INFO,DEATH,snake_id=48dd0543,cause=unknown
+2025-08-15 21:06:53,658,INFO,DEATH,snake_id=f5a0406d,cause=unknown
+2025-08-15 21:06:53,658,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:07:32,953,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:07:33,096,INFO,SPAWN,snake_id=2c561d6e,position=(496.2,129.5) type=normal
+2025-08-15 21:07:33,096,INFO,FOOD_SPAWN,type=slow position=(1018.1,656.0)
+2025-08-15 21:07:33,096,INFO,FOOD_SPAWN,type=normal position=(639.1,763.7)
+2025-08-15 21:07:33,097,INFO,FOOD_SPAWN,type=speed_boost position=(527.3,420.1)
+2025-08-15 21:07:33,097,INFO,FOOD_SPAWN,type=normal position=(1019.5,226.8)
+2025-08-15 21:07:33,097,INFO,FOOD_SPAWN,type=normal position=(328.9,382.1)
+2025-08-15 21:07:33,097,INFO,FOOD_SPAWN,type=normal position=(407.5,627.2)
+2025-08-15 21:07:33,097,INFO,FOOD_SPAWN,type=normal position=(636.9,37.3)
+2025-08-15 21:07:33,097,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:07:35,049,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=4
+2025-08-15 21:07:35,098,INFO,FOOD_SPAWN,type=normal position=(373.8,538.5)
+2025-08-15 21:07:37,105,INFO,FOOD_SPAWN,type=normal position=(147.7,481.5)
+2025-08-15 21:07:39,117,INFO,FOOD_SPAWN,type=normal position=(652.4,530.3)
+2025-08-15 21:07:39,565,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=1 new_size=5
+2025-08-15 21:07:41,132,INFO,FOOD_SPAWN,type=normal position=(679.7,615.1)
+2025-08-15 21:07:41,625,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=6
+2025-08-15 21:07:42,701,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=7
+2025-08-15 21:07:43,145,INFO,FOOD_SPAWN,type=normal position=(724.4,300.7)
+2025-08-15 21:07:43,194,INFO,PERFORMANCE,avg_fps=59.3 entities=9 frame_time=16.87ms
+2025-08-15 21:07:44,162,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=8
+2025-08-15 21:07:45,157,INFO,FOOD_SPAWN,type=normal position=(524.6,749.7)
+2025-08-15 21:07:45,596,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=9
+2025-08-15 21:07:45,613,INFO,HUNTER_TRANSFORM,snake_id=2c561d6e,position=(536.0,750.0) size=9
+2025-08-15 21:07:47,159,INFO,FOOD_SPAWN,type=normal position=(1140.4,279.7)
+2025-08-15 21:07:47,228,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=10
+2025-08-15 21:07:48,241,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=11
+2025-08-15 21:07:49,162,INFO,FOOD_SPAWN,type=normal position=(1110.5,566.5)
+2025-08-15 21:07:49,861,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=12
+2025-08-15 21:07:51,173,INFO,FOOD_SPAWN,type=immunity position=(1018.2,305.5)
+2025-08-15 21:07:52,718,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=13
+2025-08-15 21:07:53,176,INFO,FOOD_SPAWN,type=normal position=(1081.4,757.5)
+2025-08-15 21:07:53,408,INFO,PERFORMANCE,avg_fps=44.4 entities=8 frame_time=22.53ms
+2025-08-15 21:07:53,408,WARNING,PERFORMANCE_WARNING,Low FPS detected: 44.4
+2025-08-15 21:07:55,189,INFO,FOOD_SPAWN,type=normal position=(638.5,588.1)
+2025-08-15 21:07:57,205,INFO,FOOD_SPAWN,type=normal position=(336.8,517.3)
+2025-08-15 21:07:58,805,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=14
+2025-08-15 21:07:59,214,INFO,FOOD_SPAWN,type=normal position=(651.6,753.2)
+2025-08-15 21:08:01,223,INFO,FOOD_SPAWN,type=normal position=(189.6,598.3)
+2025-08-15 21:08:02,420,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=15
+2025-08-15 21:08:03,225,INFO,FOOD_SPAWN,type=normal position=(1130.7,484.8)
+2025-08-15 21:08:03,490,INFO,PERFORMANCE,avg_fps=41.7 entities=9 frame_time=23.96ms
+2025-08-15 21:08:03,490,WARNING,PERFORMANCE_WARNING,Low FPS detected: 41.7
+2025-08-15 21:08:04,336,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=16
+2025-08-15 21:08:05,266,INFO,FOOD_SPAWN,type=normal position=(343.5,418.3)
+2025-08-15 21:08:07,271,INFO,FOOD_SPAWN,type=normal position=(246.6,592.5)
+2025-08-15 21:08:09,325,INFO,FOOD_SPAWN,type=normal position=(1146.3,781.3)
+2025-08-15 21:08:09,391,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=17
+2025-08-15 21:08:10,270,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=18
+2025-08-15 21:08:11,326,INFO,FOOD_SPAWN,type=normal position=(341.0,226.6)
+2025-08-15 21:08:12,873,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=19
+2025-08-15 21:08:13,328,INFO,FOOD_SPAWN,type=normal position=(703.3,717.6)
+2025-08-15 21:08:13,575,INFO,PERFORMANCE,avg_fps=44.1 entities=9 frame_time=22.68ms
+2025-08-15 21:08:13,575,WARNING,PERFORMANCE_WARNING,Low FPS detected: 44.1
+2025-08-15 21:08:13,776,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=20
+2025-08-15 21:08:15,330,INFO,FOOD_SPAWN,type=normal position=(922.3,278.2)
+2025-08-15 21:08:15,680,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=21
+2025-08-15 21:08:17,344,INFO,FOOD_SPAWN,type=normal position=(483.2,39.3)
+2025-08-15 21:08:17,427,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=3 new_size=22
+2025-08-15 21:08:18,706,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=23
+2025-08-15 21:08:19,357,INFO,FOOD_SPAWN,type=normal position=(13.6,722.0)
+2025-08-15 21:08:21,359,INFO,FOOD_SPAWN,type=normal position=(1119.1,747.1)
+2025-08-15 21:08:23,371,INFO,FOOD_SPAWN,type=normal position=(310.7,16.9)
+2025-08-15 21:08:23,667,INFO,PERFORMANCE,avg_fps=44.2 entities=10 frame_time=22.60ms
+2025-08-15 21:08:23,667,WARNING,PERFORMANCE_WARNING,Low FPS detected: 44.2
+2025-08-15 21:08:24,097,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=24
+2025-08-15 21:08:25,383,INFO,FOOD_SPAWN,type=normal position=(1117.2,555.0)
+2025-08-15 21:08:27,385,INFO,FOOD_SPAWN,type=normal position=(921.5,399.4)
+2025-08-15 21:08:28,456,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=25
+2025-08-15 21:08:29,196,INFO,SPAWN,snake_id=48bd7a03,position=(192.1,698.7) type=normal
+2025-08-15 21:08:29,393,INFO,FOOD_SPAWN,type=normal position=(130.1,503.7)
+2025-08-15 21:08:29,719,INFO,SPAWN,snake_id=871d20ec,position=(593.6,348.7) type=normal
+2025-08-15 21:08:30,468,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=4
+2025-08-15 21:08:30,686,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=26
+2025-08-15 21:08:31,394,INFO,FOOD_SPAWN,type=normal position=(279.7,253.1)
+2025-08-15 21:08:31,529,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=5
+2025-08-15 21:08:32,500,INFO,EAT_FOOD,snake_id=871d20ec,food_type=0 new_size=4
+2025-08-15 21:08:33,050,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=27
+2025-08-15 21:08:33,409,INFO,FOOD_SPAWN,type=speed_boost position=(981.3,717.9)
+2025-08-15 21:08:33,577,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=6
+2025-08-15 21:08:33,726,INFO,PERFORMANCE,avg_fps=46.3 entities=9 frame_time=21.60ms
+2025-08-15 21:08:33,727,WARNING,PERFORMANCE_WARNING,Low FPS detected: 46.3
+2025-08-15 21:08:34,588,INFO,EAT_FOOD,snake_id=871d20ec,food_type=0 new_size=5
+2025-08-15 21:08:35,415,INFO,FOOD_SPAWN,type=normal position=(865.9,587.4)
+2025-08-15 21:08:35,662,INFO,EAT_FOOD,snake_id=871d20ec,food_type=0 new_size=6
+2025-08-15 21:08:36,334,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=7
+2025-08-15 21:08:36,401,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=28
+2025-08-15 21:08:37,423,INFO,FOOD_SPAWN,type=normal position=(997.5,426.5)
+2025-08-15 21:08:38,100,INFO,EAT_FOOD,snake_id=871d20ec,food_type=0 new_size=7
+2025-08-15 21:08:38,376,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=1 new_size=29
+2025-08-15 21:08:39,429,INFO,FOOD_SPAWN,type=speed_boost position=(763.7,301.4)
+2025-08-15 21:08:41,434,INFO,FOOD_SPAWN,type=normal position=(1034.7,348.7)
+2025-08-15 21:08:41,683,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=30
+2025-08-15 21:08:42,591,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=31
+2025-08-15 21:08:43,435,INFO,FOOD_SPAWN,type=normal position=(861.8,392.1)
+2025-08-15 21:08:43,801,INFO,PERFORMANCE,avg_fps=46.5 entities=6 frame_time=21.51ms
+2025-08-15 21:08:43,801,WARNING,PERFORMANCE_WARNING,Low FPS detected: 46.5
+2025-08-15 21:08:44,342,INFO,STARVATION_WARNING,snake_id=48bd7a03,time_without_food=8.0
+2025-08-15 21:08:44,724,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=8
+2025-08-15 21:08:44,809,INFO,EAT_FOOD,snake_id=871d20ec,food_type=1 new_size=8
+2025-08-15 21:08:45,451,INFO,FOOD_SPAWN,type=normal position=(998.5,355.9)
+2025-08-15 21:08:47,458,INFO,FOOD_SPAWN,type=normal position=(1109.5,300.5)
+2025-08-15 21:08:49,459,INFO,FOOD_SPAWN,type=speed_boost position=(764.2,196.7)
+2025-08-15 21:08:49,920,INFO,EAT_FOOD,snake_id=48bd7a03,food_type=0 new_size=9
+2025-08-15 21:08:49,937,INFO,HUNTER_TRANSFORM,snake_id=48bd7a03,position=(854.0,383.0) size=9
+2025-08-15 21:08:50,467,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=1 new_size=32
+2025-08-15 21:08:51,467,INFO,FOOD_SPAWN,type=growth position=(142.3,5.4)
+2025-08-15 21:08:51,601,INFO,PREDATION,snake_id=48bd7a03,target=871d20ec size_gain=2
+2025-08-15 21:08:51,602,INFO,DEATH,snake_id=871d20ec,cause=unknown
+2025-08-15 21:08:53,467,INFO,FOOD_SPAWN,type=normal position=(916.0,18.5)
+2025-08-15 21:08:53,883,INFO,PERFORMANCE,avg_fps=51.0 entities=6 frame_time=19.60ms
+2025-08-15 21:08:53,993,INFO,PREDATION,snake_id=2c561d6e,target=48bd7a03 size_gain=3
+2025-08-15 21:08:53,993,INFO,DEATH,snake_id=48bd7a03,cause=unknown
+2025-08-15 21:08:55,151,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=36
+2025-08-15 21:08:55,482,INFO,FOOD_SPAWN,type=normal position=(670.6,179.1)
+2025-08-15 21:08:56,547,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=37
+2025-08-15 21:08:57,493,INFO,FOOD_SPAWN,type=immunity position=(917.6,524.7)
+2025-08-15 21:08:59,493,INFO,FOOD_SPAWN,type=normal position=(1091.8,731.3)
+2025-08-15 21:09:00,417,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=38
+2025-08-15 21:09:01,506,INFO,FOOD_SPAWN,type=normal position=(1142.6,201.1)
+2025-08-15 21:09:03,514,INFO,FOOD_SPAWN,type=growth position=(120.2,212.4)
+2025-08-15 21:09:03,681,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=0 new_size=39
+2025-08-15 21:09:03,950,INFO,PERFORMANCE,avg_fps=55.9 entities=6 frame_time=17.88ms
+2025-08-15 21:09:04,855,INFO,SPAWN,snake_id=3963d7c2,position=(1050.9,616.6) type=normal
+2025-08-15 21:09:05,530,INFO,FOOD_SPAWN,type=normal position=(1192.0,624.0)
+2025-08-15 21:09:05,643,INFO,SPAWN,snake_id=272834d4,position=(346.4,414.1) type=normal
+2025-08-15 21:09:05,955,INFO,SPAWN,snake_id=d2248328,position=(226.2,103.9) type=normal
+2025-08-15 21:09:06,200,INFO,SPAWN,snake_id=a677b204,position=(487.2,324.1) type=normal
+2025-08-15 21:09:06,350,INFO,EAT_FOOD,snake_id=3963d7c2,food_type=0 new_size=4
+2025-08-15 21:09:06,479,INFO,SPAWN,snake_id=beef75a9,position=(585.9,649.1) type=normal
+2025-08-15 21:09:06,741,INFO,SPAWN,snake_id=1ef77914,position=(1069.4,285.7) type=normal
+2025-08-15 21:09:07,513,INFO,EAT_FOOD,snake_id=d2248328,food_type=4 new_size=6
+2025-08-15 21:09:07,531,INFO,FOOD_SPAWN,type=normal position=(1027.7,654.4)
+2025-08-15 21:09:08,136,INFO,EAT_FOOD,snake_id=1ef77914,food_type=0 new_size=4
+2025-08-15 21:09:08,349,INFO,EAT_FOOD,snake_id=3963d7c2,food_type=0 new_size=5
+2025-08-15 21:09:08,364,INFO,EAT_FOOD,snake_id=2c561d6e,food_type=3 new_size=40
+2025-08-15 21:09:08,796,INFO,EAT_FOOD,snake_id=272834d4,food_type=4 new_size=6
+2025-08-15 21:09:09,533,INFO,FOOD_SPAWN,type=normal position=(103.2,615.4)
+2025-08-15 21:09:10,585,INFO,EAT_FOOD,snake_id=3963d7c2,food_type=0 new_size=6
+2025-08-15 21:09:11,537,INFO,FOOD_SPAWN,type=normal position=(104.8,653.3)
+2025-08-15 21:09:11,681,INFO,SPAWN,snake_id=9184b2bc,position=(847.3,226.1) type=normal
+2025-08-15 21:09:12,496,INFO,SPAWN,snake_id=0a0b922f,position=(358.5,593.9) type=normal
+2025-08-15 21:09:13,447,INFO,EAT_FOOD,snake_id=a677b204,food_type=0 new_size=4
+2025-08-15 21:09:13,545,INFO,FOOD_SPAWN,type=normal position=(502.8,308.2)
+2025-08-15 21:09:13,846,INFO,SPAWN,snake_id=1d366040,position=(590.3,300.5) type=normal
+2025-08-15 21:09:13,847,INFO,EAT_FOOD,snake_id=a677b204,food_type=0 new_size=5
+2025-08-15 21:09:14,031,INFO,PERFORMANCE,avg_fps=57.2 entities=11 frame_time=17.48ms
+2025-08-15 21:09:14,488,INFO,STARVATION_WARNING,snake_id=beef75a9,time_without_food=8.0
+2025-08-15 21:09:14,998,INFO,EAT_FOOD,snake_id=1d366040,food_type=0 new_size=4
+2025-08-15 21:09:15,514,INFO,STARVATION_WARNING,snake_id=d2248328,time_without_food=8.0
+2025-08-15 21:09:15,548,INFO,FOOD_SPAWN,type=normal position=(459.5,279.0)
+2025-08-15 21:09:15,959,INFO,SPAWN,snake_id=b1e86172,position=(937.2,111.0) type=normal
+2025-08-15 21:09:16,146,INFO,STARVATION_WARNING,snake_id=1ef77914,time_without_food=8.0
+2025-08-15 21:09:16,293,INFO,EAT_FOOD,snake_id=1d366040,food_type=0 new_size=5
+2025-08-15 21:09:16,377,INFO,STARVATION_WARNING,snake_id=2c561d6e,time_without_food=8.0
+2025-08-15 21:09:16,494,INFO,DEATH,snake_id=beef75a9,cause=starvation
+2025-08-15 21:09:16,811,INFO,STARVATION_WARNING,snake_id=272834d4,time_without_food=8.0
+2025-08-15 21:09:17,523,INFO,DEATH,snake_id=d2248328,cause=starvation
+2025-08-15 21:09:17,557,INFO,FOOD_SPAWN,type=normal position=(1097.7,266.8)
+2025-08-15 21:09:18,148,INFO,DEATH,snake_id=1ef77914,cause=starvation
+2025-08-15 21:09:18,379,INFO,DEATH,snake_id=2c561d6e,cause=starvation
+2025-08-15 21:09:18,591,INFO,STARVATION_WARNING,snake_id=3963d7c2,time_without_food=8.0
+2025-08-15 21:09:18,807,INFO,DEATH,snake_id=272834d4,cause=starvation
+2025-08-15 21:09:19,568,INFO,FOOD_SPAWN,type=normal position=(42.0,328.4)
+2025-08-15 21:09:19,698,INFO,STARVATION_WARNING,snake_id=9184b2bc,time_without_food=8.0
+2025-08-15 21:09:19,928,INFO,EAT_FOOD,snake_id=b1e86172,food_type=0 new_size=4
+2025-08-15 21:09:20,511,INFO,STARVATION_WARNING,snake_id=0a0b922f,time_without_food=8.0
+2025-08-15 21:09:20,596,INFO,DEATH,snake_id=3963d7c2,cause=starvation
+2025-08-15 21:09:21,576,INFO,FOOD_SPAWN,type=normal position=(1091.7,402.5)
+2025-08-15 21:09:21,689,INFO,DEATH,snake_id=9184b2bc,cause=starvation
+2025-08-15 21:09:21,852,INFO,STARVATION_WARNING,snake_id=a677b204,time_without_food=8.0
+2025-08-15 21:09:22,505,INFO,DEATH,snake_id=0a0b922f,cause=starvation
+2025-08-15 21:09:23,541,INFO,EAT_FOOD,snake_id=b1e86172,food_type=0 new_size=5
+2025-08-15 21:09:23,589,INFO,FOOD_SPAWN,type=normal position=(159.4,325.1)
+2025-08-15 21:09:23,849,INFO,DEATH,snake_id=a677b204,cause=starvation
+2025-08-15 21:09:24,114,INFO,PERFORMANCE,avg_fps=60.5 entities=4 frame_time=16.52ms
+2025-08-15 21:09:24,308,INFO,STARVATION_WARNING,snake_id=1d366040,time_without_food=8.0
+2025-08-15 21:09:25,586,INFO,EAT_FOOD,snake_id=1d366040,food_type=0 new_size=6
+2025-08-15 21:09:25,603,INFO,FOOD_SPAWN,type=normal position=(493.1,305.6)
+2025-08-15 21:09:26,651,INFO,EAT_FOOD,snake_id=1d366040,food_type=0 new_size=7
+2025-08-15 21:09:27,610,INFO,FOOD_SPAWN,type=normal position=(1159.5,665.6)
+2025-08-15 21:09:29,894,INFO,GAME_SHUTDOWN
+2025-08-15 21:09:29,894,INFO,DEATH,snake_id=1d366040,cause=unknown
+2025-08-15 21:09:29,894,INFO,DEATH,snake_id=b1e86172,cause=unknown
+2025-08-15 21:09:29,895,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:27:11,208,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:27:11,399,INFO,SPAWN,snake_id=afc56cdc,position=(1002.2,222.2) type=normal
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=normal position=(895.9,397.2)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=growth position=(583.9,561.2)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=speed_boost position=(547.3,360.6)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=normal position=(219.2,776.7)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=normal position=(767.8,284.3)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=normal position=(1055.4,677.5)
+2025-08-15 21:27:11,401,INFO,FOOD_SPAWN,type=normal position=(193.2,633.9)
+2025-08-15 21:27:11,401,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:27:13,406,INFO,FOOD_SPAWN,type=normal position=(13.1,312.7)
+2025-08-15 21:27:13,685,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=4
+2025-08-15 21:27:15,410,INFO,FOOD_SPAWN,type=normal position=(173.2,469.0)
+2025-08-15 21:27:15,814,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=5
+2025-08-15 21:27:17,421,INFO,FOOD_SPAWN,type=normal position=(996.6,394.5)
+2025-08-15 21:27:18,337,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=1 new_size=6
+2025-08-15 21:27:18,766,INFO,SPAWN,snake_id=6053b9ef,position=(662.0,577.2) type=normal
+2025-08-15 21:27:19,437,INFO,FOOD_SPAWN,type=normal position=(121.0,156.3)
+2025-08-15 21:27:19,836,INFO,EAT_FOOD,snake_id=6053b9ef,food_type=4 new_size=6
+2025-08-15 21:27:21,454,INFO,FOOD_SPAWN,type=normal position=(499.4,769.7)
+2025-08-15 21:27:21,473,INFO,PERFORMANCE,avg_fps=61.2 entities=10 frame_time=16.34ms
+2025-08-15 21:27:23,468,INFO,FOOD_SPAWN,type=normal position=(631.4,610.9)
+2025-08-15 21:27:23,864,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=7
+2025-08-15 21:27:25,480,INFO,FOOD_SPAWN,type=normal position=(319.7,789.7)
+2025-08-15 21:27:26,294,INFO,EAT_FOOD,snake_id=6053b9ef,food_type=0 new_size=7
+2025-08-15 21:27:27,484,INFO,FOOD_SPAWN,type=normal position=(9.2,420.3)
+2025-08-15 21:27:28,848,INFO,SPAWN,snake_id=27b05676,position=(1057.4,653.5) type=normal
+2025-08-15 21:27:29,191,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=4
+2025-08-15 21:27:29,489,INFO,FOOD_SPAWN,type=speed_boost position=(569.7,765.8)
+2025-08-15 21:27:30,303,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=8
+2025-08-15 21:27:31,446,INFO,EAT_FOOD,snake_id=6053b9ef,food_type=0 new_size=8
+2025-08-15 21:27:31,496,INFO,FOOD_SPAWN,type=slow position=(100.2,76.2)
+2025-08-15 21:27:31,578,INFO,PERFORMANCE,avg_fps=60.6 entities=11 frame_time=16.51ms
+2025-08-15 21:27:32,387,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=5
+2025-08-15 21:27:32,633,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=2 new_size=9
+2025-08-15 21:27:32,649,INFO,HUNTER_TRANSFORM,snake_id=afc56cdc,position=(110.0,78.0) size=9
+2025-08-15 21:27:33,099,INFO,EAT_FOOD,snake_id=6053b9ef,food_type=0 new_size=9
+2025-08-15 21:27:33,508,INFO,FOOD_SPAWN,type=shrink position=(1113.4,202.6)
+2025-08-15 21:27:33,940,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=10
+2025-08-15 21:27:34,651,INFO,EAT_FOOD,snake_id=6053b9ef,food_type=0 new_size=10
+2025-08-15 21:27:35,525,INFO,FOOD_SPAWN,type=normal position=(382.6,36.9)
+2025-08-15 21:27:36,802,INFO,EAT_FOOD,snake_id=27b05676,food_type=5 new_size=3
+2025-08-15 21:27:36,950,INFO,PREDATION,snake_id=afc56cdc,target=6053b9ef size_gain=3
+2025-08-15 21:27:36,952,INFO,DEATH,snake_id=6053b9ef,cause=unknown
+2025-08-15 21:27:37,537,INFO,FOOD_SPAWN,type=normal position=(671.9,190.2)
+2025-08-15 21:27:37,887,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=14
+2025-08-15 21:27:39,547,INFO,FOOD_SPAWN,type=normal position=(483.7,748.2)
+2025-08-15 21:27:41,553,INFO,FOOD_SPAWN,type=normal position=(939.5,718.2)
+2025-08-15 21:27:41,585,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=4
+2025-08-15 21:27:41,637,INFO,PERFORMANCE,avg_fps=60.3 entities=7 frame_time=16.59ms
+2025-08-15 21:27:43,569,INFO,FOOD_SPAWN,type=shrink position=(398.6,278.6)
+2025-08-15 21:27:44,632,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=5
+2025-08-15 21:27:45,578,INFO,FOOD_SPAWN,type=slow position=(328.5,346.6)
+2025-08-15 21:27:45,889,INFO,STARVATION_WARNING,snake_id=afc56cdc,time_without_food=8.0
+2025-08-15 21:27:46,055,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=15
+2025-08-15 21:27:47,559,INFO,EAT_FOOD,snake_id=27b05676,food_type=5 new_size=3
+2025-08-15 21:27:47,575,INFO,HUNTER_TRANSFORM,snake_id=27b05676,position=(394.0,267.0) size=3
+2025-08-15 21:27:47,592,INFO,FOOD_SPAWN,type=normal position=(1150.2,630.6)
+2025-08-15 21:27:48,809,INFO,EAT_FOOD,snake_id=27b05676,food_type=2 new_size=4
+2025-08-15 21:27:49,604,INFO,FOOD_SPAWN,type=normal position=(358.4,9.1)
+2025-08-15 21:27:50,021,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=1 new_size=16
+2025-08-15 21:27:50,831,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=17
+2025-08-15 21:27:51,610,INFO,FOOD_SPAWN,type=normal position=(221.4,99.8)
+2025-08-15 21:27:51,725,INFO,PERFORMANCE,avg_fps=60.4 entities=5 frame_time=16.56ms
+2025-08-15 21:27:53,618,INFO,FOOD_SPAWN,type=normal position=(798.4,707.9)
+2025-08-15 21:27:54,629,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=18
+2025-08-15 21:27:55,625,INFO,FOOD_SPAWN,type=normal position=(570.6,131.4)
+2025-08-15 21:27:55,724,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=5
+2025-08-15 21:27:57,636,INFO,FOOD_SPAWN,type=immunity position=(455.7,436.6)
+2025-08-15 21:27:57,685,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=6
+2025-08-15 21:27:57,933,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=19
+2025-08-15 21:27:59,644,INFO,FOOD_SPAWN,type=normal position=(918.1,712.5)
+2025-08-15 21:28:00,040,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=7
+2025-08-15 21:28:01,650,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=20
+2025-08-15 21:28:01,651,INFO,FOOD_SPAWN,type=normal position=(985.9,368.6)
+2025-08-15 21:28:01,820,INFO,PERFORMANCE,avg_fps=60.3 entities=4 frame_time=16.58ms
+2025-08-15 21:28:03,345,INFO,EAT_FOOD,snake_id=27b05676,food_type=3 new_size=8
+2025-08-15 21:28:03,658,INFO,FOOD_SPAWN,type=normal position=(1032.5,85.6)
+2025-08-15 21:28:05,666,INFO,FOOD_SPAWN,type=slow position=(649.1,326.1)
+2025-08-15 21:28:05,699,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=21
+2025-08-15 21:28:07,137,INFO,EAT_FOOD,snake_id=27b05676,food_type=2 new_size=9
+2025-08-15 21:28:07,667,INFO,FOOD_SPAWN,type=normal position=(670.9,155.9)
+2025-08-15 21:28:08,294,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=22
+2025-08-15 21:28:09,001,INFO,EAT_FOOD,snake_id=27b05676,food_type=0 new_size=10
+2025-08-15 21:28:09,675,INFO,FOOD_SPAWN,type=slow position=(735.1,640.6)
+2025-08-15 21:28:11,675,INFO,FOOD_SPAWN,type=normal position=(798.0,213.7)
+2025-08-15 21:28:11,906,INFO,PERFORMANCE,avg_fps=60.4 entities=4 frame_time=16.54ms
+2025-08-15 21:28:13,106,INFO,PREDATION,snake_id=afc56cdc,target=27b05676 size_gain=3
+2025-08-15 21:28:13,106,INFO,DEATH,snake_id=27b05676,cause=unknown
+2025-08-15 21:28:13,686,INFO,FOOD_SPAWN,type=normal position=(642.6,729.2)
+2025-08-15 21:28:14,486,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=0 new_size=26
+2025-08-15 21:28:15,696,INFO,FOOD_SPAWN,type=normal position=(242.4,437.7)
+2025-08-15 21:28:16,581,INFO,SPAWN,snake_id=73181204,position=(559.5,390.7) type=normal
+2025-08-15 21:28:16,997,INFO,SPAWN,snake_id=a534d5bf,position=(573.1,228.0) type=normal
+2025-08-15 21:28:17,699,INFO,FOOD_SPAWN,type=normal position=(816.8,632.2)
+2025-08-15 21:28:19,703,INFO,EAT_FOOD,snake_id=afc56cdc,food_type=2 new_size=27
+2025-08-15 21:28:19,703,INFO,FOOD_SPAWN,type=normal position=(120.7,696.8)
+2025-08-15 21:28:20,982,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=4
+2025-08-15 21:28:21,714,INFO,FOOD_SPAWN,type=normal position=(578.8,78.2)
+2025-08-15 21:28:21,999,INFO,PERFORMANCE,avg_fps=60.4 entities=7 frame_time=16.55ms
+2025-08-15 21:28:22,094,INFO,SPAWN,snake_id=c6bc7f8d,position=(864.4,211.2) type=normal
+2025-08-15 21:28:23,389,INFO,SPAWN,snake_id=64b51227,position=(253.9,418.8) type=normal
+2025-08-15 21:28:23,670,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=5
+2025-08-15 21:28:23,719,INFO,FOOD_SPAWN,type=normal position=(817.1,476.0)
+2025-08-15 21:28:24,588,INFO,STARVATION_WARNING,snake_id=73181204,time_without_food=8.0
+2025-08-15 21:28:25,376,INFO,EAT_FOOD,snake_id=c6bc7f8d,food_type=0 new_size=4
+2025-08-15 21:28:25,724,INFO,FOOD_SPAWN,type=growth position=(565.1,771.1)
+2025-08-15 21:28:26,583,INFO,DEATH,snake_id=73181204,cause=starvation
+2025-08-15 21:28:27,706,INFO,STARVATION_WARNING,snake_id=afc56cdc,time_without_food=8.0
+2025-08-15 21:28:27,738,INFO,FOOD_SPAWN,type=normal position=(131.5,262.6)
+2025-08-15 21:28:28,280,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=4 new_size=8
+2025-08-15 21:28:29,239,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=9
+2025-08-15 21:28:29,705,INFO,DEATH,snake_id=afc56cdc,cause=starvation
+2025-08-15 21:28:29,739,INFO,FOOD_SPAWN,type=normal position=(674.6,792.8)
+2025-08-15 21:28:30,378,INFO,EAT_FOOD,snake_id=c6bc7f8d,food_type=0 new_size=5
+2025-08-15 21:28:31,308,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=10
+2025-08-15 21:28:31,390,INFO,STARVATION_WARNING,snake_id=64b51227,time_without_food=8.0
+2025-08-15 21:28:31,754,INFO,FOOD_SPAWN,type=normal position=(229.9,475.6)
+2025-08-15 21:28:31,920,INFO,EAT_FOOD,snake_id=c6bc7f8d,food_type=0 new_size=6
+2025-08-15 21:28:32,084,INFO,PERFORMANCE,avg_fps=60.5 entities=5 frame_time=16.54ms
+2025-08-15 21:28:33,393,INFO,DEATH,snake_id=64b51227,cause=starvation
+2025-08-15 21:28:33,756,INFO,FOOD_SPAWN,type=normal position=(345.6,304.9)
+2025-08-15 21:28:35,769,INFO,FOOD_SPAWN,type=normal position=(1076.4,207.2)
+2025-08-15 21:28:37,430,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=11
+2025-08-15 21:28:37,446,INFO,HUNTER_TRANSFORM,snake_id=a534d5bf,position=(239.0,481.0) size=11
+2025-08-15 21:28:37,778,INFO,FOOD_SPAWN,type=normal position=(30.2,129.1)
+2025-08-15 21:28:37,930,INFO,EAT_FOOD,snake_id=c6bc7f8d,food_type=0 new_size=7
+2025-08-15 21:28:39,779,INFO,FOOD_SPAWN,type=normal position=(225.3,529.9)
+2025-08-15 21:28:39,879,INFO,PREDATION,snake_id=a534d5bf,target=c6bc7f8d size_gain=2
+2025-08-15 21:28:39,879,INFO,DEATH,snake_id=c6bc7f8d,cause=unknown
+2025-08-15 21:28:41,437,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=14
+2025-08-15 21:28:41,781,INFO,FOOD_SPAWN,type=normal position=(1181.9,205.9)
+2025-08-15 21:28:42,175,INFO,PERFORMANCE,avg_fps=60.8 entities=5 frame_time=16.45ms
+2025-08-15 21:28:43,416,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=15
+2025-08-15 21:28:43,716,INFO,SPAWN,snake_id=0dc1aca8,position=(1031.5,173.6) type=normal
+2025-08-15 21:28:43,781,INFO,FOOD_SPAWN,type=normal position=(770.5,404.3)
+2025-08-15 21:28:44,514,INFO,EAT_FOOD,snake_id=0dc1aca8,food_type=0 new_size=4
+2025-08-15 21:28:45,696,INFO,EAT_FOOD,snake_id=0dc1aca8,food_type=0 new_size=5
+2025-08-15 21:28:45,795,INFO,FOOD_SPAWN,type=normal position=(452.7,24.1)
+2025-08-15 21:28:47,798,INFO,FOOD_SPAWN,type=immunity position=(902.4,264.7)
+2025-08-15 21:28:48,331,INFO,EAT_FOOD,snake_id=a534d5bf,food_type=0 new_size=16
+2025-08-15 21:28:49,328,INFO,EAT_FOOD,snake_id=0dc1aca8,food_type=3 new_size=6
+2025-08-15 21:28:49,444,INFO,SPAWN,snake_id=aba2a85f,position=(893.8,533.8) type=normal
+2025-08-15 21:28:49,813,INFO,FOOD_SPAWN,type=normal position=(1189.7,628.8)
+2025-08-15 21:28:51,360,INFO,EAT_FOOD,snake_id=0dc1aca8,food_type=0 new_size=7
+2025-08-15 21:28:51,824,INFO,FOOD_SPAWN,type=normal position=(877.7,317.7)
+2025-08-15 21:28:52,267,INFO,PERFORMANCE,avg_fps=60.6 entities=6 frame_time=16.51ms
+2025-08-15 21:28:53,318,INFO,EAT_FOOD,snake_id=aba2a85f,food_type=0 new_size=4
+2025-08-15 21:28:53,829,INFO,FOOD_SPAWN,type=normal position=(920.2,621.1)
+2025-08-15 21:28:55,836,INFO,FOOD_SPAWN,type=shrink position=(344.0,353.2)
+2025-08-15 21:28:56,347,INFO,STARVATION_WARNING,snake_id=a534d5bf,time_without_food=8.0
+2025-08-15 21:28:56,594,INFO,EAT_FOOD,snake_id=0dc1aca8,food_type=0 new_size=8
+2025-08-15 21:28:57,847,INFO,FOOD_SPAWN,type=normal position=(57.6,120.9)
+2025-08-15 21:28:58,342,INFO,DEATH,snake_id=a534d5bf,cause=starvation
+2025-08-15 21:28:59,582,INFO,SPAWN,snake_id=e9ea71d1,position=(999.6,438.6) type=normal
+2025-08-15 21:28:59,851,INFO,FOOD_SPAWN,type=normal position=(935.5,315.7)
+2025-08-15 21:28:59,985,INFO,EAT_FOOD,snake_id=aba2a85f,food_type=0 new_size=5
+2025-08-15 21:29:01,792,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=4
+2025-08-15 21:29:01,859,INFO,FOOD_SPAWN,type=normal position=(906.9,401.4)
+2025-08-15 21:29:02,335,INFO,PERFORMANCE,avg_fps=60.6 entities=7 frame_time=16.51ms
+2025-08-15 21:29:03,425,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=5
+2025-08-15 21:29:03,870,INFO,FOOD_SPAWN,type=normal position=(858.9,320.2)
+2025-08-15 21:29:04,605,INFO,STARVATION_WARNING,snake_id=0dc1aca8,time_without_food=8.0
+2025-08-15 21:29:04,987,INFO,EAT_FOOD,snake_id=aba2a85f,food_type=0 new_size=6
+2025-08-15 21:29:05,882,INFO,FOOD_SPAWN,type=normal position=(538.0,313.3)
+2025-08-15 21:29:06,609,INFO,DEATH,snake_id=0dc1aca8,cause=starvation
+2025-08-15 21:29:07,887,INFO,FOOD_SPAWN,type=normal position=(623.2,250.6)
+2025-08-15 21:29:08,234,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=6
+2025-08-15 21:29:08,876,INFO,EAT_FOOD,snake_id=aba2a85f,food_type=0 new_size=7
+2025-08-15 21:29:09,889,INFO,FOOD_SPAWN,type=normal position=(1076.5,616.9)
+2025-08-15 21:29:11,272,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=5 new_size=4
+2025-08-15 21:29:11,866,INFO,EAT_FOOD,snake_id=aba2a85f,food_type=0 new_size=8
+2025-08-15 21:29:11,898,INFO,FOOD_SPAWN,type=normal position=(921.0,754.3)
+2025-08-15 21:29:12,416,INFO,PERFORMANCE,avg_fps=60.4 entities=5 frame_time=16.56ms
+2025-08-15 21:29:13,910,INFO,FOOD_SPAWN,type=normal position=(1167.3,293.4)
+2025-08-15 21:29:15,244,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=5
+2025-08-15 21:29:15,919,INFO,FOOD_SPAWN,type=normal position=(756.1,505.6)
+2025-08-15 21:29:17,923,INFO,FOOD_SPAWN,type=normal position=(897.8,221.7)
+2025-08-15 21:29:19,881,INFO,STARVATION_WARNING,snake_id=aba2a85f,time_without_food=8.0
+2025-08-15 21:29:19,929,INFO,FOOD_SPAWN,type=normal position=(1189.0,741.3)
+2025-08-15 21:29:21,868,INFO,DEATH,snake_id=aba2a85f,cause=starvation
+2025-08-15 21:29:21,934,INFO,FOOD_SPAWN,type=normal position=(1185.0,434.4)
+2025-08-15 21:29:22,497,INFO,PERFORMANCE,avg_fps=60.4 entities=8 frame_time=16.55ms
+2025-08-15 21:29:23,249,INFO,STARVATION_WARNING,snake_id=e9ea71d1,time_without_food=8.0
+2025-08-15 21:29:23,349,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=6
+2025-08-15 21:29:23,366,INFO,HUNTER_TRANSFORM,snake_id=e9ea71d1,position=(747.0,500.0) size=6
+2025-08-15 21:29:23,939,INFO,FOOD_SPAWN,type=normal position=(892.9,147.1)
+2025-08-15 21:29:25,940,INFO,FOOD_SPAWN,type=normal position=(294.3,382.8)
+2025-08-15 21:29:26,087,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=7
+2025-08-15 21:29:27,952,INFO,FOOD_SPAWN,type=normal position=(88.1,5.3)
+2025-08-15 21:29:28,558,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=8
+2025-08-15 21:29:29,965,INFO,FOOD_SPAWN,type=normal position=(797.7,495.9)
+2025-08-15 21:29:30,691,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=9
+2025-08-15 21:29:31,965,INFO,FOOD_SPAWN,type=slow position=(181.6,627.5)
+2025-08-15 21:29:32,582,INFO,PERFORMANCE,avg_fps=60.4 entities=9 frame_time=16.55ms
+2025-08-15 21:29:33,574,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=2 new_size=10
+2025-08-15 21:29:33,974,INFO,FOOD_SPAWN,type=shrink position=(836.9,481.0)
+2025-08-15 21:29:35,983,INFO,FOOD_SPAWN,type=normal position=(617.7,420.6)
+2025-08-15 21:29:36,219,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=11
+2025-08-15 21:29:37,989,INFO,FOOD_SPAWN,type=normal position=(621.7,232.9)
+2025-08-15 21:29:39,589,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=12
+2025-08-15 21:29:39,999,INFO,FOOD_SPAWN,type=normal position=(1003.3,76.2)
+2025-08-15 21:29:41,916,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=13
+2025-08-15 21:29:42,016,INFO,FOOD_SPAWN,type=normal position=(136.5,67.4)
+2025-08-15 21:29:42,694,INFO,PERFORMANCE,avg_fps=60.2 entities=10 frame_time=16.61ms
+2025-08-15 21:29:44,017,INFO,FOOD_SPAWN,type=normal position=(473.5,198.2)
+2025-08-15 21:29:44,965,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=14
+2025-08-15 21:29:46,024,INFO,FOOD_SPAWN,type=immunity position=(689.2,761.0)
+2025-08-15 21:29:46,274,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=15
+2025-08-15 21:29:48,031,INFO,FOOD_SPAWN,type=normal position=(633.7,247.0)
+2025-08-15 21:29:48,687,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=16
+2025-08-15 21:29:50,046,INFO,FOOD_SPAWN,type=immunity position=(1005.1,506.6)
+2025-08-15 21:29:52,050,INFO,FOOD_SPAWN,type=immunity position=(570.6,297.8)
+2025-08-15 21:29:52,773,INFO,PERFORMANCE,avg_fps=60.4 entities=10 frame_time=16.57ms
+2025-08-15 21:29:54,063,INFO,FOOD_SPAWN,type=shrink position=(1174.2,251.4)
+2025-08-15 21:29:54,275,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=17
+2025-08-15 21:29:56,019,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=5 new_size=15
+2025-08-15 21:29:56,070,INFO,FOOD_SPAWN,type=immunity position=(697.2,315.5)
+2025-08-15 21:29:56,553,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=16
+2025-08-15 21:29:58,071,INFO,FOOD_SPAWN,type=normal position=(869.7,420.8)
+2025-08-15 21:29:58,715,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=17
+2025-08-15 21:29:59,664,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=18
+2025-08-15 21:30:00,072,INFO,FOOD_SPAWN,type=slow position=(50.1,401.2)
+2025-08-15 21:30:00,931,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=19
+2025-08-15 21:30:02,084,INFO,FOOD_SPAWN,type=normal position=(852.2,716.1)
+2025-08-15 21:30:02,775,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=20
+2025-08-15 21:30:02,843,INFO,PERFORMANCE,avg_fps=60.4 entities=7 frame_time=16.56ms
+2025-08-15 21:30:04,091,INFO,FOOD_SPAWN,type=normal position=(810.0,628.9)
+2025-08-15 21:30:06,102,INFO,FOOD_SPAWN,type=normal position=(312.9,739.5)
+2025-08-15 21:30:06,232,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=21
+2025-08-15 21:30:08,118,INFO,FOOD_SPAWN,type=normal position=(529.0,54.2)
+2025-08-15 21:30:09,811,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=2 new_size=22
+2025-08-15 21:30:10,126,INFO,FOOD_SPAWN,type=normal position=(889.7,216.8)
+2025-08-15 21:30:12,142,INFO,FOOD_SPAWN,type=immunity position=(326.6,643.6)
+2025-08-15 21:30:12,920,INFO,PERFORMANCE,avg_fps=60.3 entities=10 frame_time=16.58ms
+2025-08-15 21:30:13,582,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=23
+2025-08-15 21:30:14,146,INFO,FOOD_SPAWN,type=normal position=(586.5,128.8)
+2025-08-15 21:30:15,020,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=24
+2025-08-15 21:30:16,153,INFO,FOOD_SPAWN,type=normal position=(425.4,29.5)
+2025-08-15 21:30:18,156,INFO,FOOD_SPAWN,type=immunity position=(85.6,139.4)
+2025-08-15 21:30:20,158,INFO,FOOD_SPAWN,type=normal position=(219.0,195.6)
+2025-08-15 21:30:20,403,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=25
+2025-08-15 21:30:21,816,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=26
+2025-08-15 21:30:22,175,INFO,FOOD_SPAWN,type=normal position=(371.4,363.1)
+2025-08-15 21:30:23,013,INFO,PERFORMANCE,avg_fps=60.2 entities=10 frame_time=16.61ms
+2025-08-15 21:30:24,181,INFO,FOOD_SPAWN,type=immunity position=(873.5,560.8)
+2025-08-15 21:30:24,196,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=27
+2025-08-15 21:30:25,325,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=28
+2025-08-15 21:30:26,190,INFO,FOOD_SPAWN,type=normal position=(814.4,346.7)
+2025-08-15 21:30:27,478,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=29
+2025-08-15 21:30:28,193,INFO,FOOD_SPAWN,type=normal position=(335.7,93.2)
+2025-08-15 21:30:29,593,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=30
+2025-08-15 21:30:30,207,INFO,FOOD_SPAWN,type=normal position=(39.6,673.8)
+2025-08-15 21:30:32,213,INFO,FOOD_SPAWN,type=normal position=(274.1,356.4)
+2025-08-15 21:30:33,051,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=31
+2025-08-15 21:30:33,086,INFO,PERFORMANCE,avg_fps=60.3 entities=9 frame_time=16.59ms
+2025-08-15 21:30:34,157,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=32
+2025-08-15 21:30:34,224,INFO,FOOD_SPAWN,type=normal position=(141.3,252.9)
+2025-08-15 21:30:35,389,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=33
+2025-08-15 21:30:36,225,INFO,FOOD_SPAWN,type=normal position=(179.5,297.9)
+2025-08-15 21:30:36,536,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=34
+2025-08-15 21:30:37,999,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=35
+2025-08-15 21:30:38,231,INFO,FOOD_SPAWN,type=normal position=(59.7,753.0)
+2025-08-15 21:30:38,938,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=36
+2025-08-15 21:30:40,052,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=37
+2025-08-15 21:30:40,232,INFO,FOOD_SPAWN,type=normal position=(87.6,24.4)
+2025-08-15 21:30:41,181,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=38
+2025-08-15 21:30:41,788,INFO,SPAWN,snake_id=b6912f68,position=(640.1,690.0) type=normal
+2025-08-15 21:30:42,202,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=39
+2025-08-15 21:30:42,235,INFO,FOOD_SPAWN,type=normal position=(400.6,475.6)
+2025-08-15 21:30:43,171,INFO,PERFORMANCE,avg_fps=60.4 entities=7 frame_time=16.55ms
+2025-08-15 21:30:43,715,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=40
+2025-08-15 21:30:44,237,INFO,FOOD_SPAWN,type=speed_boost position=(1177.5,236.3)
+2025-08-15 21:30:46,048,INFO,SPAWN,snake_id=0158f88a,position=(937.5,304.3) type=normal
+2025-08-15 21:30:46,248,INFO,FOOD_SPAWN,type=normal position=(655.6,484.0)
+2025-08-15 21:30:48,254,INFO,FOOD_SPAWN,type=shrink position=(462.0,295.0)
+2025-08-15 21:30:48,722,INFO,EAT_FOOD,snake_id=0158f88a,food_type=1 new_size=4
+2025-08-15 21:30:49,791,INFO,STARVATION_WARNING,snake_id=b6912f68,time_without_food=8.0
+2025-08-15 21:30:50,255,INFO,FOOD_SPAWN,type=normal position=(192.1,235.2)
+2025-08-15 21:30:51,238,INFO,SPAWN,snake_id=d5ad8dc7,position=(979.7,558.8) type=normal
+2025-08-15 21:30:51,718,INFO,STARVATION_WARNING,snake_id=e9ea71d1,time_without_food=8.0
+2025-08-15 21:30:51,799,INFO,DEATH,snake_id=b6912f68,cause=starvation
+2025-08-15 21:30:51,980,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=41
+2025-08-15 21:30:52,264,INFO,FOOD_SPAWN,type=normal position=(1027.4,704.8)
+2025-08-15 21:30:53,255,INFO,PERFORMANCE,avg_fps=60.3 entities=9 frame_time=16.58ms
+2025-08-15 21:30:54,267,INFO,FOOD_SPAWN,type=normal position=(1146.9,640.0)
+2025-08-15 21:30:54,864,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=4
+2025-08-15 21:30:54,942,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=5 new_size=39
+2025-08-15 21:30:56,278,INFO,FOOD_SPAWN,type=normal position=(24.9,408.1)
+2025-08-15 21:30:56,525,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=5
+2025-08-15 21:30:56,723,INFO,STARVATION_WARNING,snake_id=0158f88a,time_without_food=8.0
+2025-08-15 21:30:57,862,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=40
+2025-08-15 21:30:58,279,INFO,FOOD_SPAWN,type=normal position=(1170.6,552.8)
+2025-08-15 21:30:58,724,INFO,DEATH,snake_id=0158f88a,cause=starvation
+2025-08-15 21:31:00,286,INFO,FOOD_SPAWN,type=normal position=(673.7,433.8)
+2025-08-15 21:31:00,302,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=6
+2025-08-15 21:31:00,468,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=41
+2025-08-15 21:31:02,299,INFO,FOOD_SPAWN,type=normal position=(886.0,122.0)
+2025-08-15 21:31:03,342,INFO,PERFORMANCE,avg_fps=60.4 entities=6 frame_time=16.56ms
+2025-08-15 21:31:04,310,INFO,FOOD_SPAWN,type=immunity position=(156.1,664.7)
+2025-08-15 21:31:05,234,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=42
+2025-08-15 21:31:05,775,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=7
+2025-08-15 21:31:06,313,INFO,FOOD_SPAWN,type=normal position=(870.1,635.8)
+2025-08-15 21:31:08,316,INFO,FOOD_SPAWN,type=normal position=(109.6,368.5)
+2025-08-15 21:31:08,447,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=3 new_size=43
+2025-08-15 21:31:09,788,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=8
+2025-08-15 21:31:10,332,INFO,FOOD_SPAWN,type=shrink position=(916.0,77.1)
+2025-08-15 21:31:12,324,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=44
+2025-08-15 21:31:12,341,INFO,FOOD_SPAWN,type=normal position=(475.2,373.2)
+2025-08-15 21:31:13,400,INFO,PERFORMANCE,avg_fps=60.5 entities=5 frame_time=16.53ms
+2025-08-15 21:31:14,357,INFO,FOOD_SPAWN,type=normal position=(1194.6,65.9)
+2025-08-15 21:31:15,236,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=0 new_size=9
+2025-08-15 21:31:15,252,INFO,HUNTER_TRANSFORM,snake_id=d5ad8dc7,position=(886.0,133.0) size=9
+2025-08-15 21:31:15,860,INFO,EAT_FOOD,snake_id=d5ad8dc7,food_type=5 new_size=7
+2025-08-15 21:31:16,368,INFO,FOOD_SPAWN,type=normal position=(491.2,794.3)
+2025-08-15 21:31:16,716,INFO,EAT_FOOD,snake_id=e9ea71d1,food_type=0 new_size=45
+2025-08-15 21:31:18,258,INFO,GAME_SHUTDOWN
+2025-08-15 21:31:18,258,INFO,DEATH,snake_id=e9ea71d1,cause=unknown
+2025-08-15 21:31:18,258,INFO,DEATH,snake_id=d5ad8dc7,cause=unknown
+2025-08-15 21:31:18,259,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:32:49,566,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:32:49,720,INFO,SPAWN,snake_id=7c907e9c,position=(803.7,363.5) type=normal
+2025-08-15 21:32:49,720,INFO,FOOD_SPAWN,type=normal position=(822.3,336.8)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=normal position=(685.4,528.4)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=normal position=(147.2,545.1)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=normal position=(525.7,403.4)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=speed_boost position=(390.7,454.7)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=normal position=(133.2,51.3)
+2025-08-15 21:32:49,721,INFO,FOOD_SPAWN,type=normal position=(220.7,236.7)
+2025-08-15 21:32:49,721,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:32:50,245,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=4
+2025-08-15 21:32:51,726,INFO,FOOD_SPAWN,type=normal position=(848.9,90.4)
+2025-08-15 21:32:53,020,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=5
+2025-08-15 21:32:53,726,INFO,FOOD_SPAWN,type=normal position=(727.7,121.2)
+2025-08-15 21:32:55,383,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=6
+2025-08-15 21:32:55,727,INFO,FOOD_SPAWN,type=normal position=(399.2,126.8)
+2025-08-15 21:32:57,125,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=1 new_size=7
+2025-08-15 21:32:57,730,INFO,FOOD_SPAWN,type=normal position=(1110.8,589.6)
+2025-08-15 21:32:59,529,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=8
+2025-08-15 21:32:59,741,INFO,FOOD_SPAWN,type=normal position=(1072.9,245.2)
+2025-08-15 21:32:59,791,INFO,PERFORMANCE,avg_fps=61.3 entities=8 frame_time=16.31ms
+2025-08-15 21:33:01,747,INFO,FOOD_SPAWN,type=shrink position=(366.5,645.2)
+2025-08-15 21:33:03,059,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=9
+2025-08-15 21:33:03,075,INFO,HUNTER_TRANSFORM,snake_id=7c907e9c,position=(215.0,246.0) size=9
+2025-08-15 21:33:03,750,INFO,FOOD_SPAWN,type=normal position=(32.8,654.9)
+2025-08-15 21:33:05,105,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=10
+2025-08-15 21:33:05,766,INFO,FOOD_SPAWN,type=normal position=(1017.6,638.7)
+2025-08-15 21:33:07,780,INFO,FOOD_SPAWN,type=normal position=(906.8,585.1)
+2025-08-15 21:33:08,415,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=11
+2025-08-15 21:33:09,792,INFO,FOOD_SPAWN,type=normal position=(1108.4,190.1)
+2025-08-15 21:33:09,860,INFO,PERFORMANCE,avg_fps=61.0 entities=10 frame_time=16.39ms
+2025-08-15 21:33:11,434,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=12
+2025-08-15 21:33:11,796,INFO,FOOD_SPAWN,type=normal position=(231.0,730.6)
+2025-08-15 21:33:12,559,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=13
+2025-08-15 21:33:13,800,INFO,FOOD_SPAWN,type=shrink position=(333.6,202.5)
+2025-08-15 21:33:15,210,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=14
+2025-08-15 21:33:15,801,INFO,FOOD_SPAWN,type=normal position=(903.3,54.6)
+2025-08-15 21:33:16,447,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=15
+2025-08-15 21:33:17,817,INFO,FOOD_SPAWN,type=normal position=(113.0,305.2)
+2025-08-15 21:33:19,141,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=16
+2025-08-15 21:33:19,821,INFO,FOOD_SPAWN,type=normal position=(79.7,677.9)
+2025-08-15 21:33:19,954,INFO,PERFORMANCE,avg_fps=61.0 entities=10 frame_time=16.38ms
+2025-08-15 21:33:21,824,INFO,FOOD_SPAWN,type=normal position=(537.2,24.6)
+2025-08-15 21:33:23,831,INFO,FOOD_SPAWN,type=normal position=(519.2,174.7)
+2025-08-15 21:33:24,790,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=17
+2025-08-15 21:33:25,844,INFO,FOOD_SPAWN,type=normal position=(797.6,571.1)
+2025-08-15 21:33:26,242,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=18
+2025-08-15 21:33:27,345,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=19
+2025-08-15 21:33:27,857,INFO,FOOD_SPAWN,type=normal position=(168.8,770.3)
+2025-08-15 21:33:29,869,INFO,FOOD_SPAWN,type=normal position=(384.0,251.3)
+2025-08-15 21:33:30,015,INFO,PERFORMANCE,avg_fps=60.9 entities=12 frame_time=16.41ms
+2025-08-15 21:33:30,958,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=20
+2025-08-15 21:33:31,773,INFO,SPAWN,snake_id=1b84ec44,position=(993.7,222.0) type=normal
+2025-08-15 21:33:31,873,INFO,FOOD_SPAWN,type=normal position=(1095.2,704.9)
+2025-08-15 21:33:33,887,INFO,FOOD_SPAWN,type=normal position=(1030.9,111.1)
+2025-08-15 21:33:35,901,INFO,FOOD_SPAWN,type=normal position=(772.7,298.3)
+2025-08-15 21:33:36,446,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=21
+2025-08-15 21:33:36,908,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=4
+2025-08-15 21:33:37,913,INFO,FOOD_SPAWN,type=normal position=(447.6,576.1)
+2025-08-15 21:33:39,922,INFO,FOOD_SPAWN,type=slow position=(212.0,662.1)
+2025-08-15 21:33:40,102,INFO,PERFORMANCE,avg_fps=60.9 entities=13 frame_time=16.42ms
+2025-08-15 21:33:40,645,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=5
+2025-08-15 21:33:41,931,INFO,FOOD_SPAWN,type=immunity position=(1049.8,464.8)
+2025-08-15 21:33:43,365,INFO,SPAWN,snake_id=3cbabbb2,position=(937.6,223.5) type=normal
+2025-08-15 21:33:43,432,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=6
+2025-08-15 21:33:43,944,INFO,FOOD_SPAWN,type=normal position=(1020.4,170.3)
+2025-08-15 21:33:44,449,INFO,STARVATION_WARNING,snake_id=7c907e9c,time_without_food=8.0
+2025-08-15 21:33:45,043,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=22
+2025-08-15 21:33:45,487,INFO,EAT_FOOD,snake_id=3cbabbb2,food_type=0 new_size=4
+2025-08-15 21:33:45,945,INFO,FOOD_SPAWN,type=normal position=(784.3,222.0)
+2025-08-15 21:33:47,422,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=7
+2025-08-15 21:33:47,962,INFO,FOOD_SPAWN,type=normal position=(766.1,676.3)
+2025-08-15 21:33:48,750,INFO,EAT_FOOD,snake_id=3cbabbb2,food_type=0 new_size=5
+2025-08-15 21:33:49,901,INFO,SPAWN,snake_id=e3d94a7b,position=(591.4,625.8) type=normal
+2025-08-15 21:33:49,967,INFO,FOOD_SPAWN,type=normal position=(1172.7,176.3)
+2025-08-15 21:33:50,185,INFO,PERFORMANCE,avg_fps=61.0 entities=10 frame_time=16.40ms
+2025-08-15 21:33:51,495,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=8
+2025-08-15 21:33:51,692,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=4
+2025-08-15 21:33:51,977,INFO,FOOD_SPAWN,type=normal position=(994.0,393.8)
+2025-08-15 21:33:52,874,INFO,EAT_FOOD,snake_id=3cbabbb2,food_type=0 new_size=6
+2025-08-15 21:33:53,055,INFO,STARVATION_WARNING,snake_id=7c907e9c,time_without_food=8.0
+2025-08-15 21:33:53,842,INFO,EAT_FOOD,snake_id=7c907e9c,food_type=0 new_size=23
+2025-08-15 21:33:53,992,INFO,FOOD_SPAWN,type=normal position=(670.5,639.3)
+2025-08-15 21:33:54,107,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=2 new_size=5
+2025-08-15 21:33:54,239,INFO,EAT_FOOD,snake_id=3cbabbb2,food_type=3 new_size=7
+2025-08-15 21:33:55,311,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=6
+2025-08-15 21:33:55,997,INFO,FOOD_SPAWN,type=normal position=(1133.5,655.9)
+2025-08-15 21:33:57,592,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=9
+2025-08-15 21:33:57,609,INFO,HUNTER_TRANSFORM,snake_id=1b84ec44,position=(680.0,634.0) size=9
+2025-08-15 21:33:58,000,INFO,FOOD_SPAWN,type=normal position=(43.4,648.2)
+2025-08-15 21:33:58,777,INFO,EAT_FOOD,snake_id=3cbabbb2,food_type=0 new_size=8
+2025-08-15 21:33:59,372,INFO,PREDATION,snake_id=7c907e9c,target=3cbabbb2 size_gain=2
+2025-08-15 21:33:59,372,INFO,DEATH,snake_id=3cbabbb2,cause=unknown
+2025-08-15 21:34:00,014,INFO,FOOD_SPAWN,type=normal position=(63.3,508.3)
+2025-08-15 21:34:00,260,INFO,PERFORMANCE,avg_fps=60.9 entities=5 frame_time=16.42ms
+2025-08-15 21:34:01,851,INFO,STARVATION_WARNING,snake_id=7c907e9c,time_without_food=8.0
+2025-08-15 21:34:02,015,INFO,FOOD_SPAWN,type=normal position=(356.6,373.7)
+2025-08-15 21:34:02,146,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=7
+2025-08-15 21:34:03,824,INFO,SPAWN,snake_id=17d5e1b5,position=(235.7,380.0) type=normal
+2025-08-15 21:34:03,858,INFO,DEATH,snake_id=7c907e9c,cause=starvation
+2025-08-15 21:34:03,940,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=8
+2025-08-15 21:34:04,021,INFO,FOOD_SPAWN,type=normal position=(659.9,587.3)
+2025-08-15 21:34:04,541,INFO,EAT_FOOD,snake_id=1b84ec44,food_type=0 new_size=10
+2025-08-15 21:34:05,190,INFO,SPAWN,snake_id=ae7a3c3e,position=(305.2,290.1) type=normal
+2025-08-15 21:34:06,035,INFO,FOOD_SPAWN,type=normal position=(1021.5,331.6)
+2025-08-15 21:34:08,045,INFO,FOOD_SPAWN,type=normal position=(220.1,601.8)
+2025-08-15 21:34:09,785,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=9
+2025-08-15 21:34:09,802,INFO,HUNTER_TRANSFORM,snake_id=e3d94a7b,position=(649.0,584.0) size=9
+2025-08-15 21:34:10,051,INFO,FOOD_SPAWN,type=normal position=(795.5,764.1)
+2025-08-15 21:34:10,313,INFO,PERFORMANCE,avg_fps=60.9 entities=7 frame_time=16.43ms
+2025-08-15 21:34:10,619,INFO,EAT_FOOD,snake_id=17d5e1b5,food_type=0 new_size=4
+2025-08-15 21:34:12,053,INFO,FOOD_SPAWN,type=normal position=(1170.4,273.3)
+2025-08-15 21:34:12,550,INFO,STARVATION_WARNING,snake_id=1b84ec44,time_without_food=8.0
+2025-08-15 21:34:13,193,INFO,STARVATION_WARNING,snake_id=ae7a3c3e,time_without_food=8.0
+2025-08-15 21:34:14,057,INFO,FOOD_SPAWN,type=normal position=(354.8,682.1)
+2025-08-15 21:34:14,549,INFO,DEATH,snake_id=1b84ec44,cause=starvation
+2025-08-15 21:34:15,191,INFO,DEATH,snake_id=ae7a3c3e,cause=starvation
+2025-08-15 21:34:16,064,INFO,FOOD_SPAWN,type=normal position=(593.9,430.2)
+2025-08-15 21:34:17,788,INFO,STARVATION_WARNING,snake_id=e3d94a7b,time_without_food=8.0
+2025-08-15 21:34:18,067,INFO,FOOD_SPAWN,type=speed_boost position=(811.5,222.5)
+2025-08-15 21:34:18,116,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=0 new_size=10
+2025-08-15 21:34:18,628,INFO,STARVATION_WARNING,snake_id=17d5e1b5,time_without_food=8.0
+2025-08-15 21:34:20,081,INFO,FOOD_SPAWN,type=growth position=(1191.2,431.5)
+2025-08-15 21:34:20,382,INFO,PERFORMANCE,avg_fps=60.6 entities=8 frame_time=16.49ms
+2025-08-15 21:34:20,630,INFO,DEATH,snake_id=17d5e1b5,cause=starvation
+2025-08-15 21:34:22,093,INFO,FOOD_SPAWN,type=normal position=(710.0,711.7)
+2025-08-15 21:34:22,360,INFO,EAT_FOOD,snake_id=e3d94a7b,food_type=1 new_size=11
+2025-08-15 21:34:23,094,INFO,GAME_SHUTDOWN
+2025-08-15 21:34:23,094,INFO,DEATH,snake_id=e3d94a7b,cause=unknown
+2025-08-15 21:34:23,094,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:35:00,421,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:35:00,570,INFO,SPAWN,snake_id=a3dad340,position=(812.8,140.1) type=normal
+2025-08-15 21:35:00,571,INFO,FOOD_SPAWN,type=normal position=(670.2,19.2)
+2025-08-15 21:35:00,571,INFO,FOOD_SPAWN,type=normal position=(538.8,199.3)
+2025-08-15 21:35:00,571,INFO,FOOD_SPAWN,type=normal position=(52.0,488.0)
+2025-08-15 21:35:00,571,INFO,FOOD_SPAWN,type=normal position=(494.6,27.4)
+2025-08-15 21:35:00,571,INFO,FOOD_SPAWN,type=slow position=(314.1,291.0)
+2025-08-15 21:35:00,572,INFO,FOOD_SPAWN,type=growth position=(37.7,225.9)
+2025-08-15 21:35:00,572,INFO,FOOD_SPAWN,type=normal position=(1155.8,120.3)
+2025-08-15 21:35:00,572,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:35:02,572,INFO,FOOD_SPAWN,type=normal position=(857.3,150.2)
+2025-08-15 21:35:02,706,INFO,EAT_FOOD,snake_id=a3dad340,food_type=0 new_size=4
+2025-08-15 21:35:04,477,INFO,EAT_FOOD,snake_id=a3dad340,food_type=0 new_size=5
+2025-08-15 21:35:04,577,INFO,FOOD_SPAWN,type=normal position=(840.7,88.4)
+2025-08-15 21:35:05,819,INFO,GAME_SHUTDOWN
+2025-08-15 21:35:05,820,INFO,DEATH,snake_id=a3dad340,cause=unknown
+2025-08-15 21:35:05,820,INFO,GAME_END,SNAIKS game session ended
+2025-08-15 21:35:19,736,INFO,GAME_START,SNAIKS game session started
+2025-08-15 21:35:19,971,INFO,SPAWN,snake_id=3f77a49b,position=(248.2,540.7) type=normal
+2025-08-15 21:35:19,971,INFO,FOOD_SPAWN,type=normal position=(511.6,204.7)
+2025-08-15 21:35:19,971,INFO,FOOD_SPAWN,type=normal position=(629.2,141.4)
+2025-08-15 21:35:19,971,INFO,FOOD_SPAWN,type=normal position=(943.5,771.2)
+2025-08-15 21:35:19,971,INFO,FOOD_SPAWN,type=normal position=(1009.3,180.0)
+2025-08-15 21:35:19,972,INFO,FOOD_SPAWN,type=normal position=(969.2,62.4)
+2025-08-15 21:35:19,973,INFO,FOOD_SPAWN,type=normal position=(559.2,421.6)
+2025-08-15 21:35:19,973,INFO,FOOD_SPAWN,type=normal position=(823.2,437.4)
+2025-08-15 21:35:19,973,INFO,GAME_INIT,snakes=1 food=7
+2025-08-15 21:35:21,984,INFO,FOOD_SPAWN,type=normal position=(1100.1,227.8)
+2025-08-15 21:35:23,415,INFO,EAT_FOOD,snake_id=3f77a49b,food_type=0 new_size=4
+2025-08-15 21:35:23,986,INFO,FOOD_SPAWN,type=normal position=(996.3,426.2)
+2025-08-15 21:35:25,862,INFO,EAT_FOOD,snake_id=3f77a49b,food_type=0 new_size=5
+2025-08-15 21:35:25,997,INFO,FOOD_SPAWN,type=normal position=(542.1,289.3)
+2025-08-15 21:35:27,821,INFO,EAT_FOOD,snake_id=3f77a49b,food_type=0 new_size=6
+2025-08-15 21:35:28,003,INFO,FOOD_SPAWN,type=normal position=(373.2,87.9)
+2025-08-15 21:35:29,266,INFO,GAME_SHUTDOWN
+2025-08-15 21:35:29,266,INFO,DEATH,snake_id=3f77a49b,cause=unknown
+2025-08-15 21:35:29,267,INFO,GAME_END,SNAIKS game session ended
+2025-08-17 21:25:45,932,INFO,GAME_START,SNAIKS game session started
+2025-08-17 21:25:47,377,INFO,SPAWN,snake_id=e2db7ee5,position=(177.4,512.1) type=normal
+2025-08-17 21:25:47,377,INFO,SPAWN,snake_id=b1ca9a89,position=(771.4,146.6) type=normal
+2025-08-17 21:25:47,377,INFO,SPAWN,snake_id=5c94bc2e,position=(583.4,309.6) type=normal
+2025-08-17 21:25:47,377,INFO,SPAWN,snake_id=00ca8931,position=(499.4,269.8) type=normal
+2025-08-17 21:25:47,378,INFO,SPAWN,snake_id=7e3c02ec,position=(703.0,136.0) type=normal
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(827.5,268.1)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(511.2,600.7)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(927.0,221.8)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(1150.7,678.5)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=growth position=(777.6,340.7)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(454.4,56.0)
+2025-08-17 21:25:47,378,INFO,FOOD_SPAWN,type=normal position=(445.6,606.7)
+2025-08-17 21:25:47,379,INFO,FOOD_SPAWN,type=normal position=(177.0,476.3)
+2025-08-17 21:25:47,379,INFO,FOOD_SPAWN,type=normal position=(39.5,555.5)
+2025-08-17 21:25:47,379,INFO,FOOD_SPAWN,type=shrink position=(888.7,112.8)
+2025-08-17 21:25:47,379,INFO,GAME_INIT,snakes=5 food=10
+2025-08-17 21:25:47,963,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=4
+2025-08-17 21:25:48,911,INFO,EAT_FOOD,snake_id=b1ca9a89,food_type=5 new_size=2
+2025-08-17 21:25:49,383,INFO,FOOD_SPAWN,type=normal position=(585.5,441.5)
+2025-08-17 21:25:49,481,INFO,EAT_FOOD,snake_id=7e3c02ec,food_type=0 new_size=4
+2025-08-17 21:25:49,613,INFO,EAT_FOOD,snake_id=5c94bc2e,food_type=4 new_size=6
+2025-08-17 21:25:49,813,INFO,EAT_FOOD,snake_id=00ca8931,food_type=0 new_size=4
+2025-08-17 21:25:49,961,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=5
+2025-08-17 21:25:50,452,INFO,EAT_FOOD,snake_id=b1ca9a89,food_type=0 new_size=3
+2025-08-17 21:25:51,393,INFO,FOOD_SPAWN,type=normal position=(762.0,14.0)
+2025-08-17 21:25:53,397,INFO,FOOD_SPAWN,type=normal position=(781.5,264.8)
+2025-08-17 21:25:53,970,INFO,EAT_FOOD,snake_id=5c94bc2e,food_type=0 new_size=7
+2025-08-17 21:25:54,397,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=6
+2025-08-17 21:25:54,611,INFO,EAT_FOOD,snake_id=00ca8931,food_type=0 new_size=5
+2025-08-17 21:25:54,990,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=7
+2025-08-17 21:25:55,256,INFO,EAT_FOOD,snake_id=b1ca9a89,food_type=0 new_size=4
+2025-08-17 21:25:55,403,INFO,FOOD_SPAWN,type=normal position=(71.3,162.0)
+2025-08-17 21:25:56,449,INFO,PERFORMANCE,avg_fps=60.0 entities=7 frame_time=16.68ms
+2025-08-17 21:25:57,406,INFO,FOOD_SPAWN,type=normal position=(966.0,212.8)
+2025-08-17 21:25:57,488,INFO,STARVATION_WARNING,snake_id=7e3c02ec,time_without_food=8.0
+2025-08-17 21:25:58,524,INFO,EAT_FOOD,snake_id=00ca8931,food_type=0 new_size=6
+2025-08-17 21:25:59,418,INFO,FOOD_SPAWN,type=normal position=(717.2,489.5)
+2025-08-17 21:25:59,484,INFO,DEATH,snake_id=7e3c02ec,cause=starvation
+2025-08-17 21:26:00,959,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=8
+2025-08-17 21:26:01,219,INFO,SPAWN,snake_id=6edd14c4,position=(901.2,391.9) type=normal
+2025-08-17 21:26:01,385,INFO,EAT_FOOD,snake_id=5c94bc2e,food_type=0 new_size=8
+2025-08-17 21:26:01,419,INFO,FOOD_SPAWN,type=normal position=(979.8,731.0)
+2025-08-17 21:26:02,610,INFO,EAT_FOOD,snake_id=b1ca9a89,food_type=0 new_size=5
+2025-08-17 21:26:03,429,INFO,FOOD_SPAWN,type=normal position=(391.3,711.8)
+2025-08-17 21:26:03,495,INFO,EAT_FOOD,snake_id=e2db7ee5,food_type=0 new_size=9
+2025-08-17 21:26:03,511,INFO,HUNTER_TRANSFORM,snake_id=e2db7ee5,position=(990.0,725.0) size=9
+2025-08-17 21:26:05,432,INFO,FOOD_SPAWN,type=normal position=(768.5,66.0)
+2025-08-17 21:26:06,528,INFO,STARVATION_WARNING,snake_id=00ca8931,time_without_food=8.0
+2025-08-17 21:26:06,530,INFO,PERFORMANCE,avg_fps=59.7 entities=7 frame_time=16.76ms
+2025-08-17 21:26:07,401,INFO,EAT_FOOD,snake_id=b1ca9a89,food_type=0 new_size=6
+2025-08-17 21:26:07,436,INFO,FOOD_SPAWN,type=normal position=(219.4,97.0)
+2025-08-17 21:26:08,537,INFO,DEATH,snake_id=00ca8931,cause=starvation
+2025-08-17 21:26:09,226,INFO,STARVATION_WARNING,snake_id=6edd14c4,time_without_food=8.0
+2025-08-17 21:26:09,391,INFO,STARVATION_WARNING,snake_id=5c94bc2e,time_without_food=8.0
+2025-08-17 21:26:09,439,INFO,FOOD_SPAWN,type=normal position=(381.7,53.8)
+2025-08-17 21:26:10,714,INFO,SPAWN,snake_id=6b444eb4,position=(162.3,321.5) type=normal
+2025-08-17 21:26:11,045,INFO,GAME_SHUTDOWN
+2025-08-17 21:26:11,045,INFO,DEATH,snake_id=e2db7ee5,cause=unknown
+2025-08-17 21:26:11,045,INFO,DEATH,snake_id=b1ca9a89,cause=unknown
+2025-08-17 21:26:11,045,INFO,DEATH,snake_id=5c94bc2e,cause=unknown
+2025-08-17 21:26:11,046,INFO,DEATH,snake_id=6edd14c4,cause=unknown
+2025-08-17 21:26:11,046,INFO,DEATH,snake_id=6b444eb4,cause=unknown
+2025-08-17 21:26:11,046,INFO,GAME_END,SNAIKS game session ended

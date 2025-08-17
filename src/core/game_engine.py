@@ -120,6 +120,9 @@ class GameEngine:
                     self._restart_game()
                 elif event.key == pygame.K_s:
                     self._spawn_snake()
+                elif event.key == pygame.K_f:
+                    #TODO: spawn food
+                    ...
 
     def _update(self, dt: float):
         """Update all game systems"""

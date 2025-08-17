@@ -19,6 +19,7 @@ snake_env/
 
 *.bak
 
+data/logs/game_activity.log
 
 # Jupyter Notebook
 .ipynb_checkpoints

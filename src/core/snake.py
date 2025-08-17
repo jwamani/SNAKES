@@ -332,6 +332,7 @@ class Snake:
         if other_snake.is_hunter:
             size_difference = self.size - other_snake.size
             return size_difference >= HUNTER_FEAR_MARGIN
+
         return False
 
     def eat_snake(self, other_snake: "Snake"):

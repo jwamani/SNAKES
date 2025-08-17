@@ -10,10 +10,10 @@ BLACK = (0, 0, 0)
 WHITE = (255, 255, 255)
 GREEN = (0, 255, 0)
 DARK_GREEN = (0, 150, 0)
-BRIGHT_GREEN = (50, 255, 50)
-RED = (255, 0, 0)
+BRIGHT_GREEN = (50, 200, 50)
+RED = (255, 250, 50)
 DARK_RED = (150, 0, 0)
-BRIGHT_RED = (255, 50, 50)
+BRIGHT_RED = (200, 50, 50)
 CYAN = (0, 255, 255)
 LIGHT_CYAN = (100, 255, 255)
 PURPLE = (128, 0, 128)
@@ -28,11 +28,11 @@ YELLOW = (255, 255, 0)
 # Snake Configuration (matching reference implementation exactly)
 SNAKE_INITIAL_SIZE = 3
 SNAKE_SEGMENT_SIZE = 8  # Exact match to reference SNAKE_SEGMENT_RADIUS
-SNAKE_SEGMENT_SPACING = 8  # Tight spacing for connected appearance
+SNAKE_SEGMENT_SPACING = 5  # Tight spacing for connected appearance
 SNAKE_BASE_SPEED = 150  # Reference BASE_MAX_SPEED value
 SNAKE_MAX_SPEED = 300  # Higher max for variety
 SNAKE_ACCELERATION = 200  # Reference BASE_ACCELERATION value
-SNAKE_FRICTION = 0.98  # Very high friction for smooth control like reference
+SNAKE_FRICTION = 0.99  # Very high friction for smooth control like reference
 
 # Hunter Configuration
 HUNTER_EVOLUTION_FOOD_COUNT = 6  # Easier to become hunter for more action
