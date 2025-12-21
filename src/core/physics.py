@@ -1,7 +1,7 @@
 import time
 from typing import List, Dict, Tuple
-from utils.math_utils import Vector2, clamp, circle_collision
-from utils.constants import *
+from ..utils.math_utils import Vector2, clamp, circle_collision
+from ..utils.constants import *
 
 
 class PhysicsBody:
@@ -13,7 +13,7 @@ class PhysicsBody:
         self.acceleration = Vector2(0, 0)
         self.radius = radius
         self.max_speed = 100.0
-        self.friction = 0.9
+        self.friction = 0.99
         self.mass = 1.0
 
     def update_physics(self, dt: float):
