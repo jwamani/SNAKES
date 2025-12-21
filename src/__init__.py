@@ -1,1 +1,0 @@
-# SNAIKS Source Package

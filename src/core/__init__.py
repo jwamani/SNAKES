@@ -1,1 +1,0 @@
-# SNAIKS Core Module
