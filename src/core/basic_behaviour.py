@@ -45,17 +45,17 @@ class BasicBehaviour:
         # Add food seeking behavior (uncommented for proper snake behavior)
         if nearest_food:
             food_seeking = BasicBehaviour.calculate_food_seeking(snake, nearest_food)
-            final_direction += food_seeking * 1.5 # 1.5 weight for strong food attraction
+            final_direction += food_seeking * 2.1 # 1.5 weight for strong food attraction
 
         # Add wall avoidance (keeps snakes away from edges)
         wall_avoidance = BasicBehaviour.calculate_wall_avoidance(snake)
-        final_direction += wall_avoidance * 2.0
+        final_direction += wall_avoidance * 1.5
 
         # Add random wandering only if no strong direction exists
         # This creates natural exploration behavior when not chasing food
         if final_direction.length_squared() < 0.1:
             random_wander = BasicBehaviour.calculate_random_movement(snake)
-            final_direction += random_wander * 0.5  # Weak wandering when no goal
+            final_direction += random_wander * 0.8  # Weak wandering when no goal
 
         # Normalize to get consistent direction (magnitude 1.0)
         if final_direction.length_squared() > 0:

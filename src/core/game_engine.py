@@ -37,7 +37,7 @@ class GameManager:
                     self.spawn_food()
                 self.last_food_spawn_time = time.time()
 
-        if len(self.snakes) < 5  and time.time() - self.last_snake_spawn_time > random.uniform(SNAKE_SPAWN_INTERVAL_MIN, SNAKE_SPAWN_INTERVAL_MAX):
+        if len(self.snakes) < MAX_SNAKES_ON_SCREEN  and time.time() - self.last_snake_spawn_time > random.uniform(SNAKE_SPAWN_INTERVAL_MIN, SNAKE_SPAWN_INTERVAL_MAX):
             self.spawn_snake()
             self.last_snake_spawn_time = time.time()
 
