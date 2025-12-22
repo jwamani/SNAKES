@@ -208,9 +208,7 @@ class Snake:
             # draw eyes
             if not self.is_dead and self.velocity.length_squared() > 0:
                 direction_vector = self.velocity.normalize()
-                perp_vector = Vector2(-direction_vector.y, direction_vector.x) * (
-                        SNAKE_SEGMENT_RADIUS * 0.4
-                )
+                perp_vector = Vector2(-direction_vector.y, direction_vector.x) * (SNAKE_SEGMENT_RADIUS * 0.4)
                 eye_offset_forward = direction_vector * (SNAKE_SEGMENT_RADIUS * 0.3)
                 eye1_pos = head_draw_pos + eye_offset_forward + perp_vector
                 eye2_pos = head_draw_pos + eye_offset_forward - perp_vector
