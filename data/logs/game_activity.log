@@ -5046,3 +5046,80 @@
 2025-12-21 12:28:54,263,INFO,GAME_SHUTDOWN
 2025-12-21 12:28:54,263,INFO,DEATH,snake_id=e007301c,cause=unknown
 2025-12-21 12:28:54,263,INFO,GAME_END,SNAIKS game session ended
+2025-12-21 14:09:30,797,INFO,GAME_START,SNAIKS game session started
+2025-12-21 14:09:32,021,INFO,GAME_END,SNAIKS game session ended
+2025-12-21 14:09:49,151,INFO,GAME_START,SNAIKS game session started
+2025-12-21 14:09:50,407,INFO,SPAWN,snake_id=5cef608c,position=(147.1,219.5) type=normal
+2025-12-21 14:09:50,407,INFO,FOOD_SPAWN,type=normal position=(1110.5,601.1)
+2025-12-21 14:09:50,407,INFO,FOOD_SPAWN,type=normal position=(604.5,86.7)
+2025-12-21 14:09:50,408,INFO,FOOD_SPAWN,type=normal position=(300.0,125.0)
+2025-12-21 14:09:50,408,INFO,FOOD_SPAWN,type=normal position=(734.8,549.0)
+2025-12-21 14:09:50,408,INFO,FOOD_SPAWN,type=normal position=(351.7,27.9)
+2025-12-21 14:09:50,408,INFO,FOOD_SPAWN,type=normal position=(1129.4,49.2)
+2025-12-21 14:09:50,408,INFO,FOOD_SPAWN,type=normal position=(771.1,563.6)
+2025-12-21 14:09:50,408,INFO,GAME_INIT,snakes=1 food=7
+2025-12-21 14:09:52,414,INFO,FOOD_SPAWN,type=normal position=(378.5,698.1)
+2025-12-21 14:09:52,479,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=4
+2025-12-21 14:09:53,594,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=5
+2025-12-21 14:09:54,428,INFO,FOOD_SPAWN,type=normal position=(955.5,23.1)
+2025-12-21 14:09:56,409,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=6
+2025-12-21 14:09:56,445,INFO,FOOD_SPAWN,type=normal position=(41.8,683.9)
+2025-12-21 14:09:58,455,INFO,FOOD_SPAWN,type=normal position=(772.9,276.9)
+2025-12-21 14:09:59,471,INFO,PERFORMANCE,avg_fps=59.8 entities=9 frame_time=16.73ms
+2025-12-21 14:09:59,753,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=7
+2025-12-21 14:10:00,460,INFO,FOOD_SPAWN,type=normal position=(82.7,762.3)
+2025-12-21 14:10:01,412,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=8
+2025-12-21 14:10:02,468,INFO,FOOD_SPAWN,type=normal position=(1101.0,234.3)
+2025-12-21 14:10:03,963,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=9
+2025-12-21 14:10:03,979,INFO,HUNTER_TRANSFORM,snake_id=5cef608c,position=(1092.0,226.0) size=9
+2025-12-21 14:10:04,473,INFO,FOOD_SPAWN,type=normal position=(458.7,397.8)
+2025-12-21 14:10:06,478,INFO,FOOD_SPAWN,type=normal position=(328.4,624.5)
+2025-12-21 14:10:07,456,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=10
+2025-12-21 14:10:10,238,INFO,FOOD_SPAWN,type=normal position=(107.1,167.7)
+2025-12-21 14:10:10,240,INFO,PERFORMANCE,avg_fps=60.4 entities=10 frame_time=16.55ms
+2025-12-21 14:10:17,012,INFO,STARVATION_WARNING,snake_id=5cef608c,time_without_food=9.6
+2025-12-21 14:10:17,012,INFO,FOOD_SPAWN,type=normal position=(334.6,391.0)
+2025-12-21 14:10:17,424,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=11
+2025-12-21 14:10:18,544,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=12
+2025-12-21 14:10:19,024,INFO,FOOD_SPAWN,type=immunity position=(600.3,244.6)
+2025-12-21 14:10:21,026,INFO,FOOD_SPAWN,type=normal position=(974.6,107.0)
+2025-12-21 14:10:21,063,INFO,PERFORMANCE,avg_fps=60.3 entities=10 frame_time=16.58ms
+2025-12-21 14:10:23,035,INFO,FOOD_SPAWN,type=normal position=(291.1,158.8)
+2025-12-21 14:10:25,040,INFO,FOOD_SPAWN,type=growth position=(804.4,132.2)
+2025-12-21 14:10:25,321,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=13
+2025-12-21 14:10:27,052,INFO,FOOD_SPAWN,type=normal position=(517.0,453.3)
+2025-12-21 14:10:27,534,INFO,EAT_FOOD,snake_id=5cef608c,food_type=4 new_size=16
+2025-12-21 14:10:29,055,INFO,FOOD_SPAWN,type=normal position=(797.9,95.9)
+2025-12-21 14:10:29,663,INFO,EAT_FOOD,snake_id=5cef608c,food_type=3 new_size=17
+2025-12-21 14:10:31,060,INFO,FOOD_SPAWN,type=normal position=(392.9,107.1)
+2025-12-21 14:10:31,127,INFO,PERFORMANCE,avg_fps=60.5 entities=9 frame_time=16.52ms
+2025-12-21 14:10:31,576,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=18
+2025-12-21 14:10:32,851,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=19
+2025-12-21 14:10:33,068,INFO,FOOD_SPAWN,type=normal position=(872.0,616.4)
+2025-12-21 14:10:35,077,INFO,FOOD_SPAWN,type=normal position=(862.1,671.1)
+2025-12-21 14:10:35,401,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=20
+2025-12-21 14:10:37,095,INFO,FOOD_SPAWN,type=normal position=(1180.4,443.3)
+2025-12-21 14:10:39,098,INFO,FOOD_SPAWN,type=normal position=(1018.4,559.4)
+2025-12-21 14:10:39,975,INFO,EAT_FOOD,snake_id=5cef608c,food_type=0 new_size=21
+2025-12-21 14:10:48,647,INFO,GAME_SHUTDOWN
+2025-12-21 14:10:48,647,INFO,DEATH,snake_id=5cef608c,cause=unknown
+2025-12-21 14:10:48,647,INFO,GAME_END,SNAIKS game session ended
+2025-12-21 14:12:27,550,INFO,GAME_START,SNAIKS game session started
+2025-12-21 14:12:28,781,INFO,SPAWN,snake_id=eb40fd7e,position=(434.6,490.9) type=normal
+2025-12-21 14:12:28,781,INFO,FOOD_SPAWN,type=normal position=(119.7,168.6)
+2025-12-21 14:12:28,782,INFO,FOOD_SPAWN,type=normal position=(787.5,248.4)
+2025-12-21 14:12:28,783,INFO,FOOD_SPAWN,type=normal position=(797.0,486.9)
+2025-12-21 14:12:28,783,INFO,FOOD_SPAWN,type=normal position=(1121.6,58.0)
+2025-12-21 14:12:28,783,INFO,FOOD_SPAWN,type=normal position=(1183.5,162.1)
+2025-12-21 14:12:28,783,INFO,FOOD_SPAWN,type=normal position=(260.2,388.7)
+2025-12-21 14:12:28,783,INFO,FOOD_SPAWN,type=normal position=(585.3,115.7)
+2025-12-21 14:12:28,783,INFO,GAME_INIT,snakes=1 food=7
+2025-12-21 14:12:30,793,INFO,FOOD_SPAWN,type=normal position=(185.0,448.3)
+2025-12-21 14:12:31,943,INFO,EAT_FOOD,snake_id=eb40fd7e,food_type=0 new_size=4
+2025-12-21 14:12:32,803,INFO,FOOD_SPAWN,type=normal position=(273.5,634.4)
+2025-12-21 14:12:33,232,INFO,EAT_FOOD,snake_id=eb40fd7e,food_type=0 new_size=5
+2025-12-21 14:12:34,817,INFO,FOOD_SPAWN,type=normal position=(649.6,665.0)
+2025-12-21 14:12:35,362,INFO,EAT_FOOD,snake_id=eb40fd7e,food_type=0 new_size=6
+2025-12-21 14:12:35,796,INFO,GAME_SHUTDOWN
+2025-12-21 14:12:35,796,INFO,DEATH,snake_id=eb40fd7e,cause=unknown
+2025-12-21 14:12:35,796,INFO,GAME_END,SNAIKS game session ended

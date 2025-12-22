@@ -1,0 +1,37 @@
+from typing import Literal
+
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+
+BG_COLOR = (20, 30, 40)
+FOOD_COLOR = (255, 100, 100) # light red
+
+NORMAL_SNAKE_BODY_COLOR = (50, 200, 50)  # Green
+NORMAL_SNAKE_HEAD_COLOR = (70, 220, 70)  # Lighter Green
+HUNTER_SNAKE_BODY_COLOR = (200, 50, 50)  # Red
+HUNTER_SNAKE_HEAD_COLOR = (220, 70, 70)  # Lighter Red
+DEAD_SNAKE_COLOR = (100, 100, 100)  # Grey for when they die (optional visual)
+
+FPS = 60
+WALL_BEHAVIOR = Literal["wraparound", "destructive"]
+
+FOOD_RADIUS = 7
+MAX_FOOD_ON_SCREEN = 15
+FOOD_SPAWN_INTERVAL = 0.5 # seconds
+
+INITIAL_SNAKE_LENGTH = 6
+SNAKE_SEGMENT_RADIUS = 8
+
+BASE_MAX_SPEED = 10.0
+BASE_ACCELERATION = 0.5
+
+# e.g. max_speed = BASE_MAX_SPEED / (1 + size * SIZE_SPEED_PENALTY_FACTOR)
+SIZE_SPEED_PENALTY_FACTOR = 0.0
+SIZE_ACCEL_PENALTY_FACTOR = 0.0
+
+SNAKE_SPAWN_INTERVAL_MIN = 2  # seconds
+SNAKE_SPAWN_INTERVAL_MAX = 2  # seconds
+MAX_SNAKES_ON_SCREEN = 20  # Initial limit, can be adjusted
+
+WALL_AVOIDANCE_DISTANCE = SNAKE_SEGMENT_RADIUS * 4
+PROACTIVE_AVOIDANCE_STRENGTH = 0.5 # how strongly to steer away
